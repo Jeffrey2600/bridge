@@ -1,0 +1,27 @@
+SCENARIO 1: Developer runs license generator on customer's machine
+======================================================================
+Customer: ABC Corporation
+Hardware Fingerprint: F07B7B6DD90466631005A3EE327D43A5
+Master Key: CUSTOMER_ABC_2024
+Generated Activation Code: 1394-0FD6-B09C-3C66-571F-39E3
+
+License generator saves license automatically...
+License saved: True
+
+======================================================================
+SCENARIO 2: Customer tries to activate using the UI
+======================================================================
+
+Customer enters:
+  Customer Name: ABC Corporation
+  Master Key: CUSTOMER_ABC_2024
+  Activation Code: 1394-0FD6-B09C-3C66-571F-39E3
+
+UI validates activation code...
+Validation result: True
+
+SUCCESS: Activation code is valid!
+
+======================================================================
+Cleaning up test license file...
+Done!

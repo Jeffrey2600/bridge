@@ -1,0 +1,1166 @@
+[2026-01-10 10:22:25] Starting print_ticket. Current ID: None
+[2026-01-10 10:22:25] No ID. Attempting save...
+[2026-01-10 10:22:25] Still no ID after save. Aborting.
+[2026-01-10 10:22:33] Starting print_ticket. Current ID: None
+[2026-01-10 10:22:33] No ID. Attempting save...
+[2026-01-10 10:22:33] Still no ID after save. Aborting.
+[2026-01-10 10:25:55] Starting print_ticket. Current ID: 142
+[2026-01-10 10:25:55] Querying ticket ID: 142
+[2026-01-10 10:25:55] Ticket found. No: 34
+[2026-01-10 10:25:55] Ticket data prepared. Initializing printer...
+[2026-01-10 10:25:55] PDF Generated.
+[2026-01-10 10:25:55] Calling print_ticket_direct...
+[2026-01-10 10:25:55] Print result: True
+[2026-01-10 10:27:35] Starting print_ticket. Current ID: 143
+[2026-01-10 10:27:35] Querying ticket ID: 143
+[2026-01-10 10:27:35] Ticket found. No: 35
+[2026-01-10 10:27:35] Ticket data prepared. Initializing printer...
+[2026-01-10 10:27:35] PDF Generated.
+[2026-01-10 10:27:35] Calling print_ticket_direct...
+[2026-01-10 10:27:35] Print result: True
+[2026-01-16 21:06:53] Starting print_ticket. Current ID: None
+[2026-01-16 21:06:53] No ID. Attempting save...
+[2026-01-16 21:06:53] Querying ticket ID: 145
+[2026-01-16 21:06:53] Ticket found. No: 2
+[2026-01-16 21:06:53] Ticket data prepared. Initializing printer...
+[2026-01-16 21:06:53] PDF Generated.
+[2026-01-16 21:06:53] Calling print_ticket_direct...
+[2026-01-16 21:06:53] Print result: True
+[2026-01-16 21:07:37] Starting print_ticket. Current ID: None
+[2026-01-16 21:07:37] No ID. Attempting save...
+[2026-01-16 21:07:37] Still no ID after save. Aborting.
+[2026-01-16 21:19:18] Starting print_ticket. Current ID: None
+[2026-01-16 21:19:18] No ID. Attempting save...
+[2026-01-16 21:19:18] Querying ticket ID: 147
+[2026-01-16 21:19:18] Ticket found. No: 4
+[2026-01-16 21:19:18] Ticket data prepared. Initializing printer...
+[2026-01-16 21:19:18] PDF Generated.
+[2026-01-16 21:19:18] Calling print_ticket_direct...
+[2026-01-16 21:19:18] Print result: True
+[2026-01-16 21:19:39] Starting print_ticket. Current ID: None
+[2026-01-16 21:19:39] No ID. Attempting save...
+[2026-01-16 21:19:39] Still no ID after save. Aborting.
+[2026-01-16 21:20:12] Starting print_ticket. Current ID: 149
+[2026-01-16 21:20:12] Querying ticket ID: 149
+[2026-01-16 21:20:12] Ticket found. No: 6
+[2026-01-16 21:20:12] Ticket data prepared. Initializing printer...
+[2026-01-16 21:20:12] PDF Generated.
+[2026-01-16 21:20:12] Calling print_ticket_direct...
+[2026-01-16 21:20:12] Print result: True
+[2026-01-18 10:44:15] Starting print_ticket. Current ID: None
+[2026-01-18 10:44:15] No ID. Attempting save...
+[2026-01-18 10:44:15] Querying ticket ID: 150
+[2026-01-18 10:44:15] Ticket found. No: 1
+[2026-01-18 10:44:15] Ticket data prepared. Initializing printer...
+[2026-01-18 10:44:15] PDF Generated.
+[2026-01-18 10:44:15] Calling print_ticket_direct...
+[2026-01-18 10:44:20] Print result: False
+[2026-01-18 10:44:20] Print failed (returned False).
+[2026-01-23 23:20:05] Starting print_ticket. Current ID: None
+[2026-01-23 23:20:05] No ID. Attempting save...
+[2026-01-23 23:20:05] Querying ticket ID: 151
+[2026-01-23 23:20:05] Ticket found. No: 1
+[2026-01-23 23:20:05] Ticket data prepared. Initializing printer...
+[2026-01-23 23:20:05] PDF Generated.
+[2026-01-23 23:20:05] Calling print_ticket_direct...
+[2026-01-23 23:20:08] Print result: False
+[2026-01-23 23:20:08] Print failed (returned False).
+[2026-01-23 23:20:47] Starting print_ticket. Current ID: None
+[2026-01-23 23:20:47] No ID. Attempting save...
+[2026-01-23 23:20:47] Querying ticket ID: 152
+[2026-01-23 23:20:47] Ticket found. No: 2
+[2026-01-23 23:20:47] Ticket data prepared. Initializing printer...
+[2026-01-23 23:20:47] PDF Generated.
+[2026-01-23 23:20:47] Calling print_ticket_direct...
+[2026-01-23 23:20:48] Print result: True
+[2026-01-23 23:25:27] Starting print_ticket. Current ID: None
+[2026-01-23 23:25:27] No ID. Attempting save...
+[2026-01-23 23:25:27] Still no ID after save. Aborting.
+[2026-01-23 23:25:33] Starting print_ticket. Current ID: None
+[2026-01-23 23:25:33] No ID. Attempting save...
+[2026-01-23 23:25:33] Still no ID after save. Aborting.
+[2026-01-23 23:37:53] Starting print_ticket. Current ID: None
+[2026-01-23 23:37:53] No ID. Attempting save...
+[2026-01-23 23:37:53] Still no ID after save. Aborting.
+[2026-01-23 23:37:59] Starting print_ticket. Current ID: None
+[2026-01-23 23:37:59] No ID. Attempting save...
+[2026-01-23 23:37:59] Still no ID after save. Aborting.
+[2026-01-23 23:38:00] Starting print_ticket. Current ID: None
+[2026-01-23 23:38:00] No ID. Attempting save...
+[2026-01-23 23:38:00] Still no ID after save. Aborting.
+[2026-01-23 23:38:00] Starting print_ticket. Current ID: None
+[2026-01-23 23:38:00] No ID. Attempting save...
+[2026-01-23 23:38:00] Still no ID after save. Aborting.
+[2026-01-23 23:38:00] Starting print_ticket. Current ID: None
+[2026-01-23 23:38:00] No ID. Attempting save...
+[2026-01-23 23:38:00] Still no ID after save. Aborting.
+[2026-01-23 23:38:01] Starting print_ticket. Current ID: None
+[2026-01-23 23:38:01] No ID. Attempting save...
+[2026-01-23 23:38:01] Still no ID after save. Aborting.
+[2026-01-23 23:42:48] Starting print_ticket. Current ID: None
+[2026-01-23 23:42:48] No ID. Attempting save...
+[2026-01-23 23:42:48] Querying ticket ID: 164
+[2026-01-23 23:42:48] Ticket found. No: 14
+[2026-01-23 23:42:48] Printing Ticket Data: {'ticket_no': 14, 'vehicle_no': 'TN34 AB 9000', 'customer_name': 'JEFFREY', 'material_name': 'EMPTY', 'first_weight': 12345.0, 'first_weight_time': '2026-01-23 23:42:48.841125', 'second_weight': None, 'second_weight_time': None, 'net_weight': None, 'operator_name': 'admin', 'amount': 123.0, 'company_name': 'Test Company', 'address': '123 Test St', 'city': ''}
+[2026-01-23 23:42:48] Ticket data prepared. Initializing printer...
+[2026-01-23 23:42:48] PDF Generated.
+[2026-01-23 23:42:48] Calling print_ticket_direct...
+[2026-01-23 23:42:51] Print result: False
+[2026-01-23 23:42:51] Print failed (returned False).
+[2026-01-23 23:43:45] Starting print_ticket. Current ID: None
+[2026-01-23 23:43:45] No ID. Attempting save...
+[2026-01-23 23:43:46] Still no ID after save. Aborting.
+[2026-01-24 00:08:53] Starting print_ticket. Current ID: None
+[2026-01-24 00:08:53] No ID. Attempting save...
+[2026-01-24 00:08:53] Still no ID after save. Aborting.
+[2026-01-24 00:14:22] Starting print_ticket. Current ID: None
+[2026-01-24 00:14:22] No ID. Attempting save...
+[2026-01-24 00:14:22] PENDING DATA MISSING for YESTERDAY-TRUCK. Attempting fallback search...
+[2026-01-24 00:14:22] Fallback: Found pending ticket #9999 (ID: 169)
+[2026-01-24 00:14:22] Still no ID after save. Aborting.
+[2026-01-24 00:14:31] Starting print_ticket. Current ID: None
+[2026-01-24 00:14:31] No ID. Attempting save...
+[2026-01-24 00:14:31] Still no ID after save. Aborting.
+[2026-01-24 00:16:05] Starting print_ticket. Current ID: None
+[2026-01-24 00:16:05] No ID. Attempting save...
+[2026-01-24 00:16:05] Querying ticket ID: 172
+[2026-01-24 00:16:05] Ticket found. No: 3
+[2026-01-24 00:16:05] Printing Ticket Data: {'ticket_no': 3, 'vehicle_no': 'TN34 AB 9000', 'customer_name': 'JEFFREY', 'material_name': 'LOAD', 'first_weight': 1234.0, 'first_weight_time': '2026-01-24 00:16:05.556248', 'second_weight': None, 'second_weight_time': None, 'net_weight': None, 'operator_name': 'admin', 'amount': 1.0, 'company_name': 'Test Company', 'address': '123 Test St', 'city': ''}
+[2026-01-24 00:16:05] Ticket data prepared. Initializing printer...
+[2026-01-24 00:16:05] PDF Generated.
+[2026-01-24 00:16:05] Calling print_ticket_direct...
+[2026-01-24 00:16:08] Print result: False
+[2026-01-24 00:16:08] Print failed (returned False).
+[2026-01-24 00:16:51] Starting print_ticket. Current ID: None
+[2026-01-24 00:16:51] No ID. Attempting save...
+[2026-01-24 00:16:51] Still no ID after save. Aborting.
+[2026-01-24 00:16:54] Starting print_ticket. Current ID: None
+[2026-01-24 00:16:54] No ID. Attempting save...
+[2026-01-24 00:16:54] Still no ID after save. Aborting.
+[2026-01-24 00:17:26] Starting print_ticket. Current ID: None
+[2026-01-24 00:17:26] No ID. Attempting save...
+[2026-01-24 00:17:26] PENDING DATA MISSING for YESTERDAY-TRUCK. Attempting fallback search...
+[2026-01-24 00:17:26] Fallback: Found pending ticket #9999 (ID: 175)
+[2026-01-24 00:17:26] Completing ticket ID 175. 2nd Weight: 1000.0, Net: 1000.0
+[2026-01-24 00:17:26] Ticket completed. New ID: 176
+[2026-01-24 00:17:26] Still no ID after save. Aborting.
+[2026-01-24 00:18:42] Starting print_ticket. Current ID: None
+[2026-01-24 00:18:42] No ID. Attempting save...
+[2026-01-24 00:18:42] PENDING DATA MISSING for YESTERDAY-TRUCK. Attempting fallback search...
+[2026-01-24 00:18:42] Fallback: Found pending ticket #9999 (ID: 177)
+[2026-01-24 00:18:42] Completing ticket ID 177. 2nd Weight: 1000.0, Net: 1000.0
+[2026-01-24 00:18:42] Ticket completed. New ID: 178
+[2026-01-24 00:18:42] Querying ticket ID: 178
+[2026-01-24 00:18:42] Ticket found. No: 6
+[2026-01-24 00:18:42] Printing Ticket Data: {'ticket_no': 9999, 'vehicle_no': 'YESTERDAY-TRUCK', 'customer_name': 'JEFFREY', 'material_name': 'LOAD', 'first_weight': 2000.0, 'first_weight_time': '2026-01-23 00:18:41.484418', 'second_weight': 1000.0, 'second_weight_time': '2026-01-24 00:18:42.721784', 'net_weight': 1000.0, 'operator_name': 'admin', 'amount': 0.0, 'company_name': 'Test Company', 'address': '123 Test St', 'city': ''}
+[2026-01-24 00:18:42] Ticket data prepared. Initializing printer...
+[2026-01-24 00:18:42] PDF Generated.
+[2026-01-24 00:18:42] Calling print_ticket_direct...
+[2026-01-24 00:18:45] Print result: True
+[2026-01-24 00:20:39] Starting print_ticket. Current ID: None
+[2026-01-24 00:20:39] No ID. Attempting save...
+[2026-01-24 00:20:39] EXCEPTION in save_weighment (2nd): local variable 'log' referenced before assignment
+[2026-01-24 00:20:43] Still no ID after save. Aborting.
+[2026-01-24 00:24:00] Starting print_ticket. Current ID: None
+[2026-01-24 00:24:00] No ID. Attempting save...
+[2026-01-24 00:24:00] PENDING DATA MISSING for YESTERDAY-TRUCK. Attempting fallback search...
+[2026-01-24 00:24:00] Fallback: Found pending ticket #9999 (ID: 179)
+[2026-01-24 00:24:00] Completing ticket ID 179. 2nd Weight: 1000.0, Net: 1000.0
+[2026-01-24 00:24:00] Ticket completed. New ID: 180
+[2026-01-24 00:24:00] Querying ticket ID: 180
+[2026-01-24 00:24:00] Ticket found. No: 6
+[2026-01-24 00:24:00] Printing Ticket Data: {'ticket_no': 9999, 'vehicle_no': 'YESTERDAY-TRUCK', 'customer_name': 'JEFFREY', 'material_name': 'LOAD', 'first_weight': 2000.0, 'first_weight_time': '2026-01-23 00:23:59.106235', 'second_weight': 1000.0, 'second_weight_time': '2026-01-24 00:24:00.326750', 'net_weight': 1000.0, 'operator_name': 'admin', 'amount': 0.0, 'company_name': 'Test Company', 'address': '123 Test St', 'city': ''}
+[2026-01-24 00:24:00] Ticket data prepared. Initializing printer...
+[2026-01-24 00:24:00] PDF Generated.
+[2026-01-24 00:24:00] Calling print_ticket_direct...
+[2026-01-24 00:24:02] Print result: True
+[2026-01-24 00:25:06] Starting print_ticket. Current ID: None
+[2026-01-24 00:25:06] No ID. Attempting save...
+[2026-01-24 00:25:07] Querying ticket ID: 181
+[2026-01-24 00:25:07] Ticket found. No: 6
+[2026-01-24 00:25:07] Printing Ticket Data: {'ticket_no': 6, 'vehicle_no': 'TN 58 BC 9369', 'customer_name': 'JEFFREY', 'material_name': 'LOAD', 'first_weight': 123456.0, 'first_weight_time': '2026-01-24 00:25:06.992133', 'second_weight': None, 'second_weight_time': None, 'net_weight': None, 'operator_name': 'admin', 'amount': 12.0, 'company_name': 'Test Company', 'address': '123 Test St', 'city': ''}
+[2026-01-24 00:25:07] Ticket data prepared. Initializing printer...
+[2026-01-24 00:25:07] PDF Generated.
+[2026-01-24 00:25:07] Calling print_ticket_direct...
+[2026-01-24 00:25:10] Print result: False
+[2026-01-24 00:25:10] Print failed (returned False).
+[2026-01-24 00:25:32] Starting print_ticket. Current ID: None
+[2026-01-24 00:25:32] No ID. Attempting save...
+[2026-01-24 00:25:32] Completing ticket ID 181. 2nd Weight: 123.0, Net: 123333.0
+[2026-01-24 00:25:32] Ticket completed. New ID: 182
+[2026-01-24 00:25:32] Querying ticket ID: 182
+[2026-01-24 00:25:32] Ticket found. No: 7
+[2026-01-24 00:25:32] Printing Ticket Data: {'ticket_no': 6, 'vehicle_no': 'TN 58 BC 9369', 'customer_name': 'JEFFREY', 'material_name': 'LOAD', 'first_weight': 100000.0, 'first_weight_time': '2025-11-29 17:07:00.222045', 'second_weight': 123.0, 'second_weight_time': '2026-01-24 00:25:32.634454', 'net_weight': 123333.0, 'operator_name': 'admin', 'amount': 1.0, 'company_name': 'Test Company', 'address': '123 Test St', 'city': ''}
+[2026-01-24 00:25:32] Ticket data prepared. Initializing printer...
+[2026-01-24 00:25:32] PDF Generated.
+[2026-01-24 00:25:32] Calling print_ticket_direct...
+[2026-01-24 00:25:34] Print result: True
+[2026-01-25 08:55:56] Starting print_ticket. Current ID: None
+[2026-01-25 08:55:56] No ID. Attempting save...
+[2026-01-25 08:55:56] Querying ticket ID: 183
+[2026-01-25 08:55:56] Ticket found. No: 1
+[2026-01-25 08:55:56] Printing Ticket Data: {'ticket_no': 1, 'vehicle_no': 'TN 99 BG 7000', 'customer_name': 'JEFFREY', 'material_name': 'EMPTY', 'first_weight': 2300.0, 'first_weight_time': '2026-01-25 08:55:56.111068', 'second_weight': None, 'second_weight_time': None, 'net_weight': None, 'operator_name': 'admin', 'amount': 120.0, 'company_name': 'Test Company', 'address': '123 Test St', 'city': ''}
+[2026-01-25 08:55:56] Ticket data prepared. Initializing printer...
+[2026-01-25 08:55:56] PDF Generated.
+[2026-01-25 08:55:56] Calling print_ticket_direct...
+[2026-01-25 08:55:57] Print result: True
+[2026-01-25 08:56:52] Starting print_ticket. Current ID: None
+[2026-01-25 08:56:52] No ID. Attempting save...
+[2026-01-25 08:56:52] Completing ticket ID 183. 2nd Weight: 5000.0, Net: 2700.0
+[2026-01-25 08:56:52] Ticket completed. New ID: 184
+[2026-01-25 08:56:52] Querying ticket ID: 184
+[2026-01-25 08:56:52] Ticket found. No: 2
+[2026-01-25 08:56:52] Printing Ticket Data: {'ticket_no': 1, 'vehicle_no': 'TN 99 BG 7000', 'customer_name': 'JEFFREY', 'material_name': 'LOAD', 'first_weight': 0.0, 'first_weight_time': '2025-11-29 12:21:28.731626', 'second_weight': 5000.0, 'second_weight_time': '2026-01-25 08:56:52.755550', 'net_weight': 2700.0, 'operator_name': 'admin', 'amount': 345.0, 'company_name': 'Test Company', 'address': '123 Test St', 'city': ''}
+[2026-01-25 08:56:52] Ticket data prepared. Initializing printer...
+[2026-01-25 08:56:52] PDF Generated.
+[2026-01-25 08:56:52] Calling print_ticket_direct...
+[2026-01-25 08:56:53] Print result: True
+[2026-01-25 09:05:50] Starting print_ticket. Current ID: 185
+[2026-01-25 09:05:50] Querying ticket ID: 185
+[2026-01-25 09:05:50] Ticket found. No: 3
+[2026-01-25 09:05:50] Printing Ticket Data: {'ticket_no': 3, 'vehicle_no': 'TN 99 BG 7000', 'customer_name': 'JEFFREY', 'material_name': 'LOAD', 'first_weight': 1500.0, 'first_weight_time': '2026-01-25 09:05:47.032336', 'second_weight': 2750.0, 'second_weight_time': '2026-01-25 09:05:47.032336', 'net_weight': 1250.0, 'operator_name': 'admin', 'amount': 350.0, 'company_name': 'Test Company', 'address': '123 Test St', 'city': ''}
+[2026-01-25 09:05:50] Ticket data prepared. Initializing printer...
+[2026-01-25 09:05:50] PDF Generated.
+[2026-01-25 09:05:50] Calling print_ticket_direct...
+[2026-01-25 09:05:52] Print result: True
+[2026-01-25 09:13:01] Starting print_ticket. Current ID: None
+[2026-01-25 09:13:01] No ID. Attempting save...
+[2026-01-25 09:13:01] Querying ticket ID: 186
+[2026-01-25 09:13:01] Ticket found. No: 4
+[2026-01-25 09:13:01] Printing Ticket Data: {'ticket_no': 4, 'vehicle_no': 'TN 58 AF 9822', 'customer_name': 'JEFFREY', 'material_name': 'LOAD', 'first_weight': 1234.0, 'first_weight_time': '2026-01-25 09:13:01.155502', 'second_weight': None, 'second_weight_time': None, 'net_weight': None, 'operator_name': 'admin', 'amount': 456.0, 'company_name': 'Test Company', 'address': '123 Test St', 'city': ''}
+[2026-01-25 09:13:01] Ticket data prepared. Initializing printer...
+[2026-01-25 09:13:01] PDF Generated.
+[2026-01-25 09:13:01] Calling print_ticket_direct...
+[2026-01-25 09:13:02] Print result: True
+[2026-01-25 09:24:54] Starting print_ticket. Current ID: None
+[2026-01-25 09:24:54] No ID. Attempting save...
+[2026-01-25 09:24:54] Querying ticket ID: 187
+[2026-01-25 09:24:54] Ticket found. No: 5
+[2026-01-25 09:24:54] Printing Ticket Data: {'ticket_no': 5, 'vehicle_no': 'TN 58 AF 9822', 'customer_name': 'JEFFREY', 'material_name': 'LOAD', 'first_weight': 23456.0, 'first_weight_time': '2026-01-25 09:24:54.561727', 'second_weight': None, 'second_weight_time': None, 'net_weight': None, 'operator_name': 'admin', 'amount': 234567.0, 'company_name': 'Test Company', 'address': '123 Test St', 'city': ''}
+[2026-01-25 09:24:54] Ticket data prepared. Initializing printer...
+[2026-01-25 09:24:54] PDF Generated.
+[2026-01-25 09:24:54] Calling print_ticket_direct...
+[2026-01-25 09:24:57] Print result: False
+[2026-01-25 09:24:57] Print failed (returned False).
+[2026-01-25 09:25:06] Starting print_ticket. Current ID: 187
+[2026-01-25 09:25:06] Querying ticket ID: 187
+[2026-01-25 09:25:06] Ticket found. No: 5
+[2026-01-25 09:25:06] Printing Ticket Data: {'ticket_no': 5, 'vehicle_no': 'TN 58 AF 9822', 'customer_name': 'JEFFREY', 'material_name': 'LOAD', 'first_weight': 23456.0, 'first_weight_time': '2026-01-25 09:24:54.561727', 'second_weight': None, 'second_weight_time': None, 'net_weight': None, 'operator_name': 'admin', 'amount': 234567.0, 'company_name': 'Test Company', 'address': '123 Test St', 'city': ''}
+[2026-01-25 09:25:06] Ticket data prepared. Initializing printer...
+[2026-01-25 09:25:06] PDF Generated.
+[2026-01-25 09:25:06] Calling print_ticket_direct...
+[2026-01-25 09:25:08] Print result: True
+[2026-01-26 08:09:46] Starting print_ticket. Current ID: None
+[2026-01-26 08:09:46] No ID. Attempting save...
+[2026-01-26 08:09:46] Querying ticket ID: 188
+[2026-01-26 08:09:46] Ticket found. No: 1
+[2026-01-26 08:09:46] Printing Ticket Data: {'ticket_no': 1, 'vehicle_no': 'TN 54 AG 7890', 'customer_name': 'JEFFREY', 'material_name': 'LOAD', 'first_weight': 5678.0, 'first_weight_time': '2026-01-26 08:09:46.437029', 'second_weight': None, 'second_weight_time': None, 'net_weight': 5678.0, 'operator_name': 'admin', 'amount': 124.0, 'company_name': 'Test Company', 'address': '123 Test St', 'city': ''}
+[2026-01-26 08:09:46] Ticket data prepared. Initializing printer...
+[2026-01-26 08:09:46] PDF Generated.
+[2026-01-26 08:09:46] Calling print_ticket_direct...
+[2026-01-26 08:09:46] Print result: True
+[2026-01-26 08:17:35] Starting print_ticket. Current ID: None
+[2026-01-26 08:17:35] No ID. Attempting save...
+[2026-01-26 08:17:35] Querying ticket ID: 189
+[2026-01-26 08:17:35] Ticket found. No: 2
+[2026-01-26 08:17:35] Printing Ticket Data: {'ticket_no': 2, 'vehicle_no': 'TN 43', 'customer_name': 'JEFFREY', 'material_name': 'LOAD', 'first_weight': 2536.0, 'first_weight_time': '2026-01-26 08:17:35.286289', 'second_weight': None, 'second_weight_time': None, 'net_weight': 2536.0, 'operator_name': 'admin', 'amount': 123.0, 'company_name': 'Test Company', 'address': '123 Test St', 'city': ''}
+[2026-01-26 08:17:35] Ticket data prepared. Initializing printer...
+[2026-01-26 08:17:35] PDF Generated.
+[2026-01-26 08:17:35] Calling print_ticket_direct...
+[2026-01-26 08:17:35] Print result: True
+[2026-01-26 08:34:02] Starting print_ticket. Current ID: None
+[2026-01-26 08:34:02] No ID. Attempting save...
+[2026-01-26 08:34:02] Querying ticket ID: 190
+[2026-01-26 08:34:02] Ticket found. No: 3
+[2026-01-26 08:34:02] Printing Ticket Data: {'ticket_no': 3, 'vehicle_no': 'TN 58 AF 9822', 'customer_name': 'JEFFREY', 'material_name': 'LOAD', 'first_weight': 12345.0, 'first_weight_time': '2026-01-26 08:34:02.911211', 'second_weight': None, 'second_weight_time': None, 'net_weight': 12345.0, 'operator_name': 'admin', 'amount': 123.0, 'company_name': 'Test Company', 'address': '123 Test St', 'city': ''}
+[2026-01-26 08:34:02] Ticket data prepared. Initializing printer...
+[2026-01-26 08:34:02] PDF Generated.
+[2026-01-26 08:34:02] Calling print_ticket_direct...
+[2026-01-26 08:34:03] Print result: True
+[2026-02-01 10:18:20] Starting print_ticket. Current ID: None
+[2026-02-01 10:18:20] No ID. Attempting save...
+[2026-02-01 10:18:20] Querying ticket ID: 191
+[2026-02-01 10:18:20] Ticket found. No: 1
+[2026-02-01 10:18:20] Printing Ticket Data: {'ticket_no': 1, 'vehicle_no': 'TN 56 JH 5656', 'customer_name': 'JEFFREY', 'material_name': 'EMPTY', 'first_weight': 7000.0, 'first_weight_time': '2026-02-01 10:18:20.298459', 'second_weight': None, 'second_weight_time': None, 'net_weight': 7000.0, 'operator_name': 'admin', 'amount': 123.0, 'company_name': 'Test Company', 'address': '123 Test St', 'city': ''}
+[2026-02-01 10:18:20] Ticket data prepared. Initializing printer...
+[2026-02-01 10:18:20] PDF Generated.
+[2026-02-01 10:18:20] Calling print_ticket_direct...
+[2026-02-01 10:18:24] Print result: False
+[2026-02-01 10:18:24] Print failed (returned False).
+[2026-02-01 10:20:26] Starting print_ticket. Current ID: None
+[2026-02-01 10:20:26] No ID. Attempting save...
+[2026-02-01 10:20:26] Completing ticket ID 191. 2nd Weight: 25000.0, Net: 18000.0
+[2026-02-01 10:20:26] Ticket completed. New ID: 192
+[2026-02-01 10:20:26] Querying ticket ID: 192
+[2026-02-01 10:20:26] Ticket found. No: 2
+[2026-02-01 10:20:26] Printing Ticket Data: {'ticket_no': 1, 'vehicle_no': 'TN 56 JH 5656', 'customer_name': 'JEFFREY', 'material_name': 'LOAD', 'first_weight': 0.0, 'first_weight_time': '2025-11-29 12:21:28.731626', 'second_weight': 25000.0, 'second_weight_time': '2026-02-01 10:20:26.958275', 'net_weight': 18000.0, 'operator_name': 'admin', 'amount': 2345.0, 'company_name': 'Test Company', 'address': '123 Test St', 'city': ''}
+[2026-02-01 10:20:26] Ticket data prepared. Initializing printer...
+[2026-02-01 10:20:27] PDF Generated.
+[2026-02-01 10:20:27] Calling print_ticket_direct...
+[2026-02-01 10:20:30] Print result: False
+[2026-02-01 10:20:30] Print failed (returned False).
+[2026-02-01 10:21:55] Starting print_ticket. Current ID: None
+[2026-02-01 10:21:55] No ID. Attempting save...
+[2026-02-01 10:21:55] Completing ticket ID 192. 2nd Weight: 23000.0, Net: 16000.0
+[2026-02-01 10:21:55] Ticket completed. New ID: 193
+[2026-02-01 10:21:55] Querying ticket ID: 193
+[2026-02-01 10:21:55] Ticket found. No: 3
+[2026-02-01 10:21:55] Printing Ticket Data: {'ticket_no': 2, 'vehicle_no': 'TN 56 JH 5656', 'customer_name': 'JEFFREY', 'material_name': 'LOAD', 'first_weight': 1234.0, 'first_weight_time': '2025-11-29 12:29:00.985975', 'second_weight': 23000.0, 'second_weight_time': '2026-02-01 10:21:55.082080', 'net_weight': 16000.0, 'operator_name': 'admin', 'amount': 230.0, 'company_name': 'Test Company', 'address': '123 Test St', 'city': ''}
+[2026-02-01 10:21:55] Ticket data prepared. Initializing printer...
+[2026-02-01 10:21:55] PDF Generated.
+[2026-02-01 10:21:55] Calling print_ticket_direct...
+[2026-02-01 10:21:57] Print result: False
+[2026-02-01 10:21:57] Print failed (returned False).
+[2026-02-01 10:34:05] Starting print_ticket. Current ID: None
+[2026-02-01 10:34:05] No ID. Attempting save...
+[2026-02-01 10:34:05] Completing ticket ID 192. First Weight: 7000.0, 2nd Weight: 20000.0, Calculated Net: 13000.0
+[2026-02-01 10:34:05] Ticket completed. New ID: 194
+[2026-02-01 10:34:05] Querying ticket ID: 194
+[2026-02-01 10:34:05] Ticket found. No: 4
+[2026-02-01 10:34:05] Printing Ticket Data: {'ticket_no': 2, 'vehicle_no': 'TN 56 JH 5656', 'customer_name': 'JEFFREY', 'material_name': 'LOAD', 'first_weight': 1234.0, 'first_weight_time': '2025-11-29 12:29:00.985975', 'second_weight': 20000.0, 'second_weight_time': '2026-02-01 10:34:05.316882', 'net_weight': 13000.0, 'operator_name': 'admin', 'amount': 20.0, 'company_name': 'Test Company', 'address': '123 Test St', 'city': ''}
+[2026-02-01 10:34:05] Ticket data prepared. Initializing printer...
+[2026-02-01 10:34:05] PDF Generation - First: 1234.0, Second: 20000.0, Net (from DB): 13000.0, Gross: 20000.0, Tare: 1234.0
+[2026-02-01 10:34:05] PDF Generated.
+[2026-02-01 10:34:05] Calling print_ticket_direct...
+[2026-02-01 10:34:09] Print result: False
+[2026-02-01 10:34:09] Print failed (returned False).
+[2026-02-01 10:40:51] Loading 2nd weighment record. Using second_weight (20000.0) as first_weight for new weighment
+[2026-02-01 10:40:51] Displayed first weight: 20000.00 kg (from second weight from previous 2nd weighment)
+[2026-02-01 10:41:12] Starting print_ticket. Current ID: None
+[2026-02-01 10:41:12] No ID. Attempting save...
+[2026-02-01 10:41:12] Completing ticket ID 194. First Weight: 20000.0, 2nd Weight: 9000.0, Calculated Net: 11000.0
+[2026-02-01 10:41:12] Ticket completed. New ID: 195
+[2026-02-01 10:41:12] Querying ticket ID: 195
+[2026-02-01 10:41:12] Ticket found. No: 5
+[2026-02-01 10:41:12] Printing Ticket Data: {'ticket_no': 4, 'vehicle_no': 'TN 56 JH 5656', 'customer_name': 'JEFFREY', 'material_name': 'LOAD', 'first_weight': 25000.0, 'first_weight_time': '2025-11-29 12:56:44.539772', 'second_weight': 9000.0, 'second_weight_time': '2026-02-01 10:41:12.717521', 'net_weight': 11000.0, 'operator_name': 'admin', 'amount': 80.0, 'company_name': 'Test Company', 'address': '123 Test St', 'city': ''}
+[2026-02-01 10:41:12] Ticket data prepared. Initializing printer...
+[2026-02-01 10:41:12] PDF Generation - First: 25000.0, Second: 9000.0, Net (from DB): 11000.0, Gross: 25000.0, Tare: 9000.0
+[2026-02-01 10:41:12] PDF Generated.
+[2026-02-01 10:41:12] Calling print_ticket_direct...
+[2026-02-01 10:41:14] Direct Print - First: 25000.0, Second: 9000.0, Net (from DB): 11000.0, Gross: 25000.0, Tare: 9000.0
+[2026-02-01 10:41:14] Print result: True
+[2026-02-01 17:59:23] Loading 2nd weighment record. Using second_weight (20000.0) as first_weight for new weighment
+[2026-02-01 17:59:23] Displayed first weight: 20000.00 kg (from second weight from previous 2nd weighment)
+[2026-02-01 17:59:39] Starting print_ticket. Current ID: None
+[2026-02-01 17:59:39] No ID. Attempting save...
+[2026-02-01 17:59:39] Completing ticket ID 194. First Weight: 20000.0, 2nd Weight: 13000.0, Calculated Net: 7000.0
+[2026-02-01 17:59:39] Ticket completed. New ID: 196
+[2026-02-01 17:59:39] Querying ticket ID: 196
+[2026-02-01 17:59:39] Ticket found. No: 6
+[2026-02-01 17:59:39] Printing Ticket Data: {'ticket_no': 4, 'vehicle_no': 'TN 56 JH 5656', 'customer_name': 'JEFFREY', 'material_name': 'EMPTY', 'first_weight': 25000.0, 'first_weight_time': '2025-11-29 12:56:44.539772', 'second_weight': 13000.0, 'second_weight_time': '2026-02-01 17:59:39.513732', 'net_weight': 7000.0, 'operator_name': 'admin', 'amount': 125.0, 'company_name': 'Test Company', 'address': '123 Test St', 'city': ''}
+[2026-02-01 17:59:39] Ticket data prepared. Initializing printer...
+[2026-02-01 17:59:39] PDF Generation - First: 25000.0, Second: 13000.0, Net (from DB): 7000.0, Gross: 25000.0, Tare: 13000.0
+[2026-02-01 17:59:39] EXCEPTION in print_ticket: 'Canvas' object has no attribute 'setCharSpace'
+[2026-02-01 18:02:09] Loading 2nd weighment record. Using second_weight (13000.0) as first_weight for new weighment
+[2026-02-01 18:02:09] Displayed first weight: 13000.00 kg (from second weight from previous 2nd weighment)
+[2026-02-01 18:02:23] Starting print_ticket. Current ID: None
+[2026-02-01 18:02:23] No ID. Attempting save...
+[2026-02-01 18:02:23] Completing ticket ID 196. First Weight: 13000.0, 2nd Weight: 35200.0, Calculated Net: 22200.0
+[2026-02-01 18:02:23] Ticket completed. New ID: 197
+[2026-02-01 18:02:23] Querying ticket ID: 197
+[2026-02-01 18:02:23] Ticket found. No: 7
+[2026-02-01 18:02:23] Printing Ticket Data: {'ticket_no': 6, 'vehicle_no': 'TN 56 JH 5656', 'customer_name': 'JEFFREY', 'material_name': 'EMPTY', 'first_weight': 100000.0, 'first_weight_time': '2025-11-29 17:07:00.222045', 'second_weight': 35200.0, 'second_weight_time': '2026-02-01 18:02:23.372404', 'net_weight': 22200.0, 'operator_name': 'admin', 'amount': 450.0, 'company_name': 'Test Company', 'address': '123 Test St', 'city': ''}
+[2026-02-01 18:02:23] Ticket data prepared. Initializing printer...
+[2026-02-01 18:02:23] PDF Generation - First: 100000.0, Second: 35200.0, Net (from DB): 22200.0, Gross: 100000.0, Tare: 35200.0
+[2026-02-01 18:02:23] EXCEPTION in print_ticket: 'Canvas' object has no attribute 'setCharSpace'
+[2026-02-01 18:04:15] Loading 1st weighment record. Using first_weight (7000.0) normally
+[2026-02-01 18:04:15] Displayed first weight: 7000.00 kg (from first weight from 1st weighment)
+[2026-02-01 18:04:27] Starting print_ticket. Current ID: None
+[2026-02-01 18:04:27] No ID. Attempting save...
+[2026-02-01 18:04:27] Completing ticket ID 191. First Weight: 7000.0, 2nd Weight: 7000.0, Calculated Net: 0.0
+[2026-02-01 18:04:27] Ticket completed. New ID: 198
+[2026-02-01 18:04:27] Querying ticket ID: 198
+[2026-02-01 18:04:27] Ticket found. No: 8
+[2026-02-01 18:04:27] Printing Ticket Data: {'ticket_no': 1, 'vehicle_no': 'TN 56 JH 5656', 'customer_name': 'JEFFREY', 'material_name': 'EMPTY', 'first_weight': 0.0, 'first_weight_time': '2025-11-29 12:21:28.731626', 'second_weight': 7000.0, 'second_weight_time': '2026-02-01 18:04:27.907765', 'net_weight': 0.0, 'operator_name': 'admin', 'amount': 230.0, 'company_name': 'Test Company', 'address': '123 Test St', 'city': ''}
+[2026-02-01 18:04:27] Ticket data prepared. Initializing printer...
+[2026-02-01 18:04:27] PDF Generation - First: 0.0, Second: 7000.0, Net (from DB): 0.0, Gross: 7000.0, Tare: 0.0
+[2026-02-01 18:04:27] EXCEPTION in print_ticket: 'Canvas' object has no attribute 'setCharacterSpacing'
+[2026-02-01 18:06:49] Starting print_ticket. Current ID: None
+[2026-02-01 18:06:49] No ID. Attempting save...
+[2026-02-01 18:06:49] PENDING DATA MISSING for TN 56. Attempting fallback search...
+[2026-02-01 18:06:49] Fallback: No strictly 'Pending' ticket found. Checking today's vehicles...
+[2026-02-01 18:06:49] Fallback: No tickets found at all.
+[2026-02-01 18:06:52] Still no ID after save. Aborting.
+[2026-02-01 18:07:01] Loading 2nd weighment record. Using second_weight (25000.0) as first_weight for new weighment
+[2026-02-01 18:07:01] Displayed first weight: 25000.00 kg (from second weight from previous 2nd weighment)
+[2026-02-01 18:07:07] Starting print_ticket. Current ID: None
+[2026-02-01 18:07:07] No ID. Attempting save...
+[2026-02-01 18:07:07] Completing ticket ID 192. First Weight: 25000.0, 2nd Weight: 20.0, Calculated Net: 24980.0
+[2026-02-01 18:07:07] Ticket completed. New ID: 199
+[2026-02-01 18:07:07] Querying ticket ID: 199
+[2026-02-01 18:07:07] Ticket found. No: 9
+[2026-02-01 18:07:07] Printing Ticket Data: {'ticket_no': 2, 'vehicle_no': 'TN 56 JH 5656', 'customer_name': 'JEFFREY', 'material_name': 'LOAD', 'first_weight': 1234.0, 'first_weight_time': '2025-11-29 12:29:00.985975', 'second_weight': 20.0, 'second_weight_time': '2026-02-01 18:07:07.828729', 'net_weight': 24980.0, 'operator_name': 'admin', 'amount': 20.0, 'company_name': 'Test Company', 'address': '123 Test St', 'city': ''}
+[2026-02-01 18:07:07] Ticket data prepared. Initializing printer...
+[2026-02-01 18:07:07] PDF Generation - First: 1234.0, Second: 20.0, Net (from DB): 24980.0, Gross: 1234.0, Tare: 20.0
+[2026-02-01 18:07:07] PDF Generated.
+[2026-02-01 18:07:07] Calling print_ticket_direct...
+[2026-02-01 18:07:08] Direct Print - First: 1234.0, Second: 20.0, Net (from DB): 24980.0, Gross: 1234.0, Tare: 20.0
+[2026-02-01 18:07:08] Print result: True
+[2026-02-01 23:10:36] Starting print_ticket. Current ID: 200
+[2026-02-01 23:10:36] Querying ticket ID: 200
+[2026-02-01 23:10:36] Ticket found. No: 10
+[2026-02-01 23:10:36] Printing Ticket Data: {'ticket_no': 10, 'vehicle_no': 'TN 58 AF 9822', 'customer_name': 'JEFFREY', 'material_name': 'LOAD', 'first_weight': 12345.0, 'first_weight_time': '2026-02-01 23:10:34.659713', 'second_weight': 34567.0, 'second_weight_time': '2026-02-01 23:10:34.659713', 'net_weight': 22222.0, 'operator_name': 'admin', 'amount': 123.0, 'company_name': 'Test Company', 'address': '123 Test St', 'city': ''}
+[2026-02-01 23:10:36] Ticket data prepared. Initializing printer...
+[2026-02-01 23:10:36] PDF Generation - First: 12345.0, Second: 34567.0, Net (from DB): 22222.0, Gross: 34567.0, Tare: 12345.0
+[2026-02-01 23:10:36] PDF Generated.
+[2026-02-01 23:10:36] Calling print_ticket_direct...
+[2026-02-01 23:10:36] Direct Print - First: 12345.0, Second: 34567.0, Net (from DB): 22222.0, Gross: 34567.0, Tare: 12345.0
+[2026-02-01 23:10:36] Print result: True
+[2026-02-01 23:10:53] Direct Print - First: 7000.0, Second: 20.0, Net (from DB): 24980.0, Gross: 7000.0, Tare: 20.0
+[2026-02-11 23:36:12] Starting print_ticket. Current ID: None
+[2026-02-11 23:36:12] No ID. Attempting save...
+[2026-02-11 23:36:12] Querying ticket ID: 201
+[2026-02-11 23:36:12] Ticket found. No: 1
+[2026-02-11 23:36:12] Printing Ticket Data: {'ticket_no': 1, 'vehicle_no': '56789', 'customer_name': 'JEFFREY', 'material_name': 'LOAD', 'first_weight': 56320.0, 'first_weight_time': '2026-02-11 23:36:12.179951', 'second_weight': None, 'second_weight_time': None, 'net_weight': None, 'operator_name': 'admin', 'amount': 54531.0, 'company_name': 'Test Company', 'address': '123 Test St', 'city': ''}
+[2026-02-11 23:36:12] Ticket data prepared. Initializing printer...
+[2026-02-11 23:36:12] PDF Generation - First: 56320.0, Second: 0.0, Net (from DB): None, Net (used): 0.0, Gross: 56320.0, Tare: 0.0
+[2026-02-11 23:36:12] PDF Generated.
+[2026-02-11 23:36:12] Calling print_ticket_direct...
+[2026-02-11 23:36:14] Direct Print - First: 56320.0, Second: 0.0, Net (from DB): None, Net (used): 0.0, Gross: 56320.0, Tare: 0.0
+[2026-02-11 23:36:14] Print result: True
+[2026-02-11 23:36:25] Loading 1st weighment record. Using first_weight (56320.0) normally
+[2026-02-11 23:36:25] Displayed first weight: 56320.00 kg (from first weight from 1st weighment)
+[2026-02-11 23:36:45] Starting print_ticket. Current ID: None
+[2026-02-11 23:36:45] No ID. Attempting save...
+[2026-02-11 23:36:45] Completing ticket ID 201. First Weight: 56320.0, 2nd Weight: 2112365.0, Calculated Net: 2056045.0
+[2026-02-11 23:36:45] Ticket completed. New ID: 202
+[2026-02-11 23:36:45] Querying ticket ID: 202
+[2026-02-11 23:36:45] Ticket found. No: 2
+[2026-02-11 23:36:45] Printing Ticket Data: {'ticket_no': 1, 'vehicle_no': '56789', 'customer_name': 'JEFFREY', 'material_name': 'LOAD', 'first_weight': 0.0, 'first_weight_time': '2025-11-29 12:21:28.731626', 'second_weight': 2112365.0, 'second_weight_time': '2026-02-11 23:36:45.518097', 'net_weight': 2056045.0, 'operator_name': 'admin', 'amount': 9998.0, 'company_name': 'Test Company', 'address': '123 Test St', 'city': ''}
+[2026-02-11 23:36:45] Ticket data prepared. Initializing printer...
+[2026-02-11 23:36:45] PDF Generation - First: 0.0, Second: 2112365.0, Net (from DB): 2056045.0, Net (used): 2056045.0, Gross: 2112365.0, Tare: 0.0
+[2026-02-11 23:36:45] PDF Generated.
+[2026-02-11 23:36:45] Calling print_ticket_direct...
+[2026-02-11 23:36:46] Direct Print - First: 0.0, Second: 2112365.0, Net (from DB): 2056045.0, Net (used): 2056045.0, Gross: 2112365.0, Tare: 0.0
+[2026-02-11 23:36:46] Print result: True
+[2026-02-14 18:21:08] Starting print_ticket. Current ID: None
+[2026-02-14 18:21:08] No ID. Attempting save...
+[2026-02-14 18:21:08] Querying ticket ID: 203
+[2026-02-14 18:21:08] Ticket found. No: 1
+[2026-02-14 18:21:08] Printing Ticket Data: {'ticket_no': 1, 'vehicle_no': 'TN AA 01 0101', 'customer_name': 'JEFFREY', 'material_name': 'EMPTY', 'first_weight': 1500.0, 'first_weight_time': '2026-02-14 18:21:08.545868', 'second_weight': None, 'second_weight_time': None, 'net_weight': None, 'operator_name': 'admin', 'amount': 123.0, 'company_name': 'Test Company', 'address': '123 Test St', 'city': ''}
+[2026-02-14 18:21:08] Ticket data prepared. Initializing printer...
+[2026-02-14 18:21:08] PDF Generation - First: 1500.0, Second: None, Net (from DB): None, Net (calculated): 1500.0, Gross: 1500.0, Tare: 0.0
+[2026-02-14 18:21:08] PDF Generated.
+[2026-02-14 18:21:08] Calling print_ticket_direct...
+[2026-02-14 18:21:11] Direct Print - First: 1500.0, Second: None, Net (from DB): None, Net (calculated): 1500.0, Gross: 1500.0, Tare: 0.0
+[2026-02-14 18:21:11] Print result: True
+[2026-02-14 18:21:41] Loading 1st weighment record. Using first_weight (1500.0) normally
+[2026-02-14 18:21:41] Displayed first weight: 1500.00 kg (from first weight from 1st weighment)
+[2026-02-14 18:21:53] Starting print_ticket. Current ID: None
+[2026-02-14 18:21:53] No ID. Attempting save...
+[2026-02-14 18:21:53] Completing ticket ID 203. First Weight: 1500.0, 2nd Weight: 2500.0, Calculated Net: 1000.0
+[2026-02-14 18:21:53] Ticket completed. New ID: 204
+[2026-02-14 18:21:53] Querying ticket ID: 204
+[2026-02-14 18:21:53] Ticket found. No: 2
+[2026-02-14 18:21:53] Printing Ticket Data: {'ticket_no': 1, 'vehicle_no': 'TN AA 01 0101', 'customer_name': 'JEFFREY', 'material_name': 'EMPTY', 'first_weight': 0.0, 'first_weight_time': '2025-11-29 12:21:28.731626', 'second_weight': 2500.0, 'second_weight_time': '2026-02-14 18:21:53.251308', 'net_weight': 1000.0, 'operator_name': 'admin', 'amount': 234.0, 'company_name': 'Test Company', 'address': '123 Test St', 'city': ''}
+[2026-02-14 18:21:53] Ticket data prepared. Initializing printer...
+[2026-02-14 18:21:53] PDF Generation - First: 0.0, Second: 2500.0, Net (from DB): 1000.0, Net (calculated): 1000.0, Gross: 2500.0, Tare: 0.0
+[2026-02-14 18:21:53] PDF Generated.
+[2026-02-14 18:21:53] Calling print_ticket_direct...
+[2026-02-14 18:21:54] Direct Print - First: 0.0, Second: 2500.0, Net (from DB): 1000.0, Net (calculated): 1000.0, Gross: 2500.0, Tare: 0.0
+[2026-02-14 18:21:54] Print result: True
+[2026-02-14 18:23:09] Direct Print - First: 1500.0, Second: 2500.0, Net (from DB): 1000.0, Net (calculated): 1000.0, Gross: 2500.0, Tare: 1500.0
+[2026-02-14 18:24:06] Loading 1st weighment record. Using first_weight (1500.0) normally
+[2026-02-14 18:24:06] Displayed first weight: 1500.00 kg (from first weight from 1st weighment)
+[2026-02-14 18:24:15] Starting print_ticket. Current ID: None
+[2026-02-14 18:24:15] No ID. Attempting save...
+[2026-02-14 18:24:15] Completing ticket ID 203. First Weight: 1500.0, 2nd Weight: 3000.0, Calculated Net: 1500.0
+[2026-02-14 18:24:15] Ticket completed. New ID: 205
+[2026-02-14 18:24:16] Querying ticket ID: 205
+[2026-02-14 18:24:16] Ticket found. No: 3
+[2026-02-14 18:24:16] Printing Ticket Data: {'ticket_no': 1, 'vehicle_no': 'TN AA 01 0101', 'customer_name': 'JEFFREY', 'material_name': 'EMPTY', 'first_weight': 0.0, 'first_weight_time': '2025-11-29 12:21:28.731626', 'second_weight': 3000.0, 'second_weight_time': '2026-02-14 18:24:15.947183', 'net_weight': 1500.0, 'operator_name': 'admin', 'amount': 250.0, 'company_name': 'Test Company', 'address': '123 Test St', 'city': ''}
+[2026-02-14 18:24:16] Ticket data prepared. Initializing printer...
+[2026-02-14 18:24:16] PDF Generation - First: 0.0, Second: 3000.0, Net (from DB): 1500.0, Net (calculated): 1500.0, Gross: 3000.0, Tare: 0.0
+[2026-02-14 18:24:16] PDF Generated.
+[2026-02-14 18:24:16] Calling print_ticket_direct...
+[2026-02-14 18:24:17] Direct Print - First: 0.0, Second: 3000.0, Net (from DB): 1500.0, Net (calculated): 1500.0, Gross: 3000.0, Tare: 0.0
+[2026-02-14 18:24:17] Print result: True
+[2026-02-14 18:25:29] Loading 1st weighment record. Using first_weight (1500.0) normally
+[2026-02-14 18:25:29] Displayed first weight: 1500.00 kg (from first weight from 1st weighment)
+[2026-02-14 18:25:38] Starting print_ticket. Current ID: None
+[2026-02-14 18:25:38] No ID. Attempting save...
+[2026-02-14 18:25:38] Completing ticket ID 203. First Weight: 1500.0, 2nd Weight: 3000.0, Calculated Net: 1500.0
+[2026-02-14 18:25:38] Ticket completed. New ID: 206
+[2026-02-14 18:25:38] Querying ticket ID: 206
+[2026-02-14 18:25:38] Ticket found. No: 4
+[2026-02-14 18:25:38] Printing Ticket Data: {'ticket_no': 1, 'vehicle_no': 'TN AA 01 0101', 'customer_name': 'JEFFREY', 'material_name': 'EMPTY', 'first_weight': 0.0, 'first_weight_time': '2025-11-29 12:21:28.731626', 'second_weight': 3000.0, 'second_weight_time': '2026-02-14 18:25:38.137039', 'net_weight': 1500.0, 'operator_name': 'admin', 'amount': 250.0, 'company_name': 'Test Company', 'address': '123 Test St', 'city': ''}
+[2026-02-14 18:25:38] Ticket data prepared. Initializing printer...
+[2026-02-14 18:25:38] PDF Generation - First: 0.0, Second: 3000.0, Net (from DB): 1500.0, Net (calculated): 1500.0, Gross: 3000.0, Tare: 0.0
+[2026-02-14 18:25:38] PDF Generated.
+[2026-02-14 18:25:38] Calling print_ticket_direct...
+[2026-02-14 18:25:39] Direct Print - First: 0.0, Second: 3000.0, Net (from DB): 1500.0, Net (calculated): 1500.0, Gross: 3000.0, Tare: 0.0
+[2026-02-14 18:25:39] Print result: True
+[2026-02-14 18:35:49] Loading 1st weighment record. Using first_weight (1500.0) normally
+[2026-02-14 18:35:49] Displayed first weight: 1500.00 kg (from first weight from 1st weighment)
+[2026-02-14 18:36:01] Starting print_ticket. Current ID: None
+[2026-02-14 18:36:01] No ID. Attempting save...
+[2026-02-14 18:36:01] Completing ticket ID 203. First Weight: 1500.0, 2nd Weight: 3500.0, Calculated Net: 2000.0
+[2026-02-14 18:36:01] Ticket completed. New ID: 207
+[2026-02-14 18:36:01] Querying ticket ID: 207
+[2026-02-14 18:36:01] Ticket found. Ticket No: 5, First Wt: 1500.0, Second Wt: 3500.0, Net Wt: 2000.0
+[2026-02-14 18:36:01] Ticket data prepared: ticket_no=5, first_wt=1500.0, second_wt=3500.0, net_wt=2000.0, amount=233.0
+[2026-02-14 18:36:01] Initializing printer...
+[2026-02-14 18:36:01] PDF Generation - First: 1500.0, Second: 3500.0, Net (from DB): 2000.0, Net (calculated): 2000.0, Gross: 3500.0, Tare: 1500.0
+[2026-02-14 18:36:01] PDF Generated.
+[2026-02-14 18:36:01] Calling print_ticket_direct...
+[2026-02-14 18:36:03] Direct Print - First: 1500.0, Second: 3500.0, Net (from DB): 2000.0, Net (calculated): 2000.0, Gross: 3500.0, Tare: 1500.0
+[2026-02-14 18:36:03] Print result: True
+[2026-02-14 18:44:10] Loading 1st weighment record. Using first_weight (1500.0) normally
+[2026-02-14 18:44:10] Displayed first weight: 1500.00 kg (from first weight from 1st weighment)
+[2026-02-14 18:44:29] Starting print_ticket. Current ID: None
+[2026-02-14 18:44:29] No ID. Attempting save...
+[2026-02-14 18:44:29] Completing ticket ID 203. First Weight: 1500.0, 2nd Weight: 3000.0, Calculated Net: 1500.0
+[2026-02-14 18:44:29] Ticket completed. New ID: 208
+[2026-02-14 18:44:30] Querying ticket ID: 208
+[2026-02-14 18:44:30] Ticket found. Ticket No: 6, First Wt: 1500.0, Second Wt: 3000.0, Net Wt: 1500.0
+[2026-02-14 18:44:30] Ticket data prepared: ticket_no=6, first_wt=1500.0, second_wt=3000.0, net_wt=1500.0, amount=234.0
+[2026-02-14 18:44:30] Initializing printer...
+[2026-02-14 18:44:30] PDF Generation - First: 1500.0, Second: 3000.0, Net (from DB): 1500.0, Net (calculated): 1500.0, Gross: 3000.0, Tare: 1500.0
+[2026-02-14 18:44:30] PDF Generated.
+[2026-02-14 18:44:30] Calling print_ticket_direct...
+[2026-02-14 18:44:31] Direct Print - First: 1500.0, Second: 3000.0, Net (from DB): 1500.0, Net (calculated): 1500.0, Gross: 3000.0, Tare: 1500.0
+[2026-02-14 18:44:31] Print result: True
+[2026-02-14 22:00:30] Loading 2nd weighment record. Using second_weight (2500.0) as first_weight for new weighment
+[2026-02-14 22:00:30] Displayed first weight: 2500.00 kg (from second weight from previous 2nd weighment)
+[2026-02-14 22:00:42] Starting print_ticket. Current ID: None
+[2026-02-14 22:00:42] No ID. Attempting save...
+[2026-02-14 22:00:42] Completing ticket ID 204. First Weight: 2500.0, 2nd Weight: 8000.0, Calculated Net: 5500.0
+[2026-02-14 22:00:42] Ticket completed. New ID: 209
+[2026-02-14 22:00:42] Querying ticket ID: 209
+[2026-02-14 22:00:42] Ticket found. Ticket No: 7, First Wt: 2500.0, Second Wt: 8000.0, Net Wt: 5500.0
+[2026-02-14 22:00:42] Ticket data prepared: ticket_no=7, first_wt=2500.0, second_wt=8000.0, net_wt=5500.0, amount=125.0
+[2026-02-14 22:00:42] Initializing printer...
+[2026-02-14 22:00:42] PDF Generation - First: 2500.0, Second: 8000.0, Net (from DB): 5500.0, Net (calculated): 5500.0, Gross: 8000.0, Tare: 2500.0
+[2026-02-14 22:00:42] PDF Generated.
+[2026-02-14 22:00:42] Calling print_ticket_direct...
+[2026-02-14 22:00:43] Direct Print - First: 2500.0, Second: 8000.0, Net (from DB): 5500.0, Net (calculated): 5500.0, Gross: 8000.0, Tare: 2500.0
+[2026-02-14 22:00:43] Print result: True
+[2026-02-14 22:02:19] Starting print_ticket. Current ID: None
+[2026-02-14 22:02:19] No ID. Attempting save...
+[2026-02-14 22:02:19] Querying ticket ID: 210
+[2026-02-14 22:02:19] Ticket found. Ticket No: 8, First Wt: 4567.0, Second Wt: None, Net Wt: None
+[2026-02-14 22:02:19] Ticket data prepared: ticket_no=8, first_wt=4567.0, second_wt=0.0, net_wt=0.0, amount=234.0
+[2026-02-14 22:02:19] Initializing printer...
+[2026-02-14 22:02:19] PDF Generation - First: 4567.0, Second: 0.0, Net (from DB): 0.0, Net (calculated): 4567.0, Gross: 4567.0, Tare: 0.0
+[2026-02-14 22:02:19] PDF Generated.
+[2026-02-14 22:02:19] Calling print_ticket_direct...
+[2026-02-14 22:02:19] Direct Print - First: 4567.0, Second: 0.0, Net (from DB): 0.0, Net (calculated): 4567.0, Gross: 4567.0, Tare: 0.0
+[2026-02-14 22:02:19] Print result: True
+[2026-02-14 22:02:43] Loading 1st weighment record. Using first_weight (4567.0) normally
+[2026-02-14 22:02:43] Displayed first weight: 4567.00 kg (from first weight from 1st weighment)
+[2026-02-14 22:02:56] Starting print_ticket. Current ID: None
+[2026-02-14 22:02:56] No ID. Attempting save...
+[2026-02-14 22:02:56] Completing ticket ID 210. First Weight: 4567.0, 2nd Weight: 6000.0, Calculated Net: 1433.0
+[2026-02-14 22:02:56] Ticket completed. New ID: 211
+[2026-02-14 22:02:56] Querying ticket ID: 211
+[2026-02-14 22:02:56] Ticket found. Ticket No: 9, First Wt: 4567.0, Second Wt: 6000.0, Net Wt: 1433.0
+[2026-02-14 22:02:56] Ticket data prepared: ticket_no=9, first_wt=4567.0, second_wt=6000.0, net_wt=1433.0, amount=678.0
+[2026-02-14 22:02:56] Initializing printer...
+[2026-02-14 22:02:56] PDF Generation - First: 4567.0, Second: 6000.0, Net (from DB): 1433.0, Net (calculated): 1433.0, Gross: 6000.0, Tare: 4567.0
+[2026-02-14 22:02:56] PDF Generated.
+[2026-02-14 22:02:56] Calling print_ticket_direct...
+[2026-02-14 22:02:56] Direct Print - First: 4567.0, Second: 6000.0, Net (from DB): 1433.0, Net (calculated): 1433.0, Gross: 6000.0, Tare: 4567.0
+[2026-02-14 22:02:56] Print result: True
+[2026-02-14 22:03:17] Loading 2nd weighment record. Using second_weight (6000.0) as first_weight for new weighment
+[2026-02-14 22:03:17] Displayed first weight: 6000.00 kg (from second weight from previous 2nd weighment)
+[2026-02-14 22:03:27] Starting print_ticket. Current ID: None
+[2026-02-14 22:03:27] No ID. Attempting save...
+[2026-02-14 22:03:27] Completing ticket ID 211. First Weight: 6000.0, 2nd Weight: 7000.0, Calculated Net: 1000.0
+[2026-02-14 22:03:27] Ticket completed. New ID: 212
+[2026-02-14 22:03:27] Querying ticket ID: 212
+[2026-02-14 22:03:27] Ticket found. Ticket No: 10, First Wt: 6000.0, Second Wt: 7000.0, Net Wt: 1000.0
+[2026-02-14 22:03:27] Ticket data prepared: ticket_no=10, first_wt=6000.0, second_wt=7000.0, net_wt=1000.0, amount=22.0
+[2026-02-14 22:03:27] Initializing printer...
+[2026-02-14 22:03:27] PDF Generation - First: 6000.0, Second: 7000.0, Net (from DB): 1000.0, Net (calculated): 1000.0, Gross: 7000.0, Tare: 6000.0
+[2026-02-14 22:03:27] PDF Generated.
+[2026-02-14 22:03:27] Calling print_ticket_direct...
+[2026-02-14 22:03:27] Direct Print - First: 6000.0, Second: 7000.0, Net (from DB): 1000.0, Net (calculated): 1000.0, Gross: 7000.0, Tare: 6000.0
+[2026-02-14 22:03:27] Print result: True
+[2026-02-14 22:10:01] Loading 2nd weighment record. Using second_weight (7000.0) as first_weight for new weighment
+[2026-02-14 22:10:01] Displayed first weight: 7000.00 kg (from second weight from previous 2nd weighment)
+[2026-02-14 22:10:16] Starting print_ticket. Current ID: None
+[2026-02-14 22:10:16] No ID. Attempting save...
+[2026-02-14 22:10:16] Completing ticket ID 212. First Weight: 7000.0, 2nd Weight: 10000.0, Calculated Net: 3000.0
+[2026-02-14 22:10:16] Ticket completed. New ID: 213
+[2026-02-14 22:10:16] Querying ticket ID: 213
+[2026-02-14 22:10:16] Ticket found. Ticket No: 11, First Wt: 7000.0, Second Wt: 10000.0, Net Wt: 3000.0
+[2026-02-14 22:10:16] Ticket data prepared: ticket_no=11, first_wt=7000.0, second_wt=10000.0, net_wt=3000.0, amount=90.0
+[2026-02-14 22:10:16] Initializing printer...
+[2026-02-14 22:10:16] PDF Generation - First: 7000.0, Second: 10000.0, Net (from DB): 3000.0, Net (calculated): 3000.0, Gross: 10000.0, Tare: 7000.0
+[2026-02-14 22:10:16] PDF Generated.
+[2026-02-14 22:10:16] Calling print_ticket_direct...
+[2026-02-14 22:10:17] Direct Print - First: 7000.0, Second: 10000.0, Net (from DB): 3000.0, Net (calculated): 3000.0, Gross: 10000.0, Tare: 7000.0
+[2026-02-14 22:10:17] Print result: True
+[2026-02-14 22:10:42] Starting print_ticket. Current ID: None
+[2026-02-14 22:10:42] No ID. Attempting save...
+[2026-02-14 22:10:42] Querying ticket ID: 214
+[2026-02-14 22:10:42] Ticket found. Ticket No: 12, First Wt: 1000.0, Second Wt: None, Net Wt: None
+[2026-02-14 22:10:42] Ticket data prepared: ticket_no=12, first_wt=1000.0, second_wt=0.0, net_wt=0.0, amount=67.0
+[2026-02-14 22:10:42] Initializing printer...
+[2026-02-14 22:10:42] PDF Generation - First: 1000.0, Second: 0.0, Net (from DB): 0.0, Net (calculated): 1000.0, Gross: 1000.0, Tare: 0.0
+[2026-02-14 22:10:42] PDF Generated.
+[2026-02-14 22:10:42] Calling print_ticket_direct...
+[2026-02-14 22:10:43] Direct Print - First: 1000.0, Second: 0.0, Net (from DB): 0.0, Net (calculated): 1000.0, Gross: 1000.0, Tare: 0.0
+[2026-02-14 22:10:43] Print result: True
+[2026-02-14 22:10:54] Loading 1st weighment record. Using first_weight (1000.0) normally
+[2026-02-14 22:10:54] Displayed first weight: 1000.00 kg (from first weight from 1st weighment)
+[2026-02-14 22:11:03] Starting print_ticket. Current ID: None
+[2026-02-14 22:11:03] No ID. Attempting save...
+[2026-02-14 22:11:03] Completing ticket ID 214. First Weight: 1000.0, 2nd Weight: 5000.0, Calculated Net: 4000.0
+[2026-02-14 22:11:03] Ticket completed. New ID: 215
+[2026-02-14 22:11:03] Querying ticket ID: 215
+[2026-02-14 22:11:03] Ticket found. Ticket No: 13, First Wt: 1000.0, Second Wt: 5000.0, Net Wt: 4000.0
+[2026-02-14 22:11:03] Ticket data prepared: ticket_no=13, first_wt=1000.0, second_wt=5000.0, net_wt=4000.0, amount=89.0
+[2026-02-14 22:11:03] Initializing printer...
+[2026-02-14 22:11:03] PDF Generation - First: 1000.0, Second: 5000.0, Net (from DB): 4000.0, Net (calculated): 4000.0, Gross: 5000.0, Tare: 1000.0
+[2026-02-14 22:11:03] PDF Generated.
+[2026-02-14 22:11:03] Calling print_ticket_direct...
+[2026-02-14 22:11:04] Direct Print - First: 1000.0, Second: 5000.0, Net (from DB): 4000.0, Net (calculated): 4000.0, Gross: 5000.0, Tare: 1000.0
+[2026-02-14 22:11:04] Print result: True
+[2026-02-14 22:11:19] Loading 2nd weighment record. Using second_weight (5000.0) as first_weight for new weighment
+[2026-02-14 22:11:19] Displayed first weight: 5000.00 kg (from second weight from previous 2nd weighment)
+[2026-02-14 22:11:29] Starting print_ticket. Current ID: None
+[2026-02-14 22:11:29] No ID. Attempting save...
+[2026-02-14 22:11:29] Completing ticket ID 215. First Weight: 5000.0, 2nd Weight: 8000.0, Calculated Net: 3000.0
+[2026-02-14 22:11:29] Ticket completed. New ID: 216
+[2026-02-14 22:11:29] Querying ticket ID: 216
+[2026-02-14 22:11:29] Ticket found. Ticket No: 14, First Wt: 5000.0, Second Wt: 8000.0, Net Wt: 3000.0
+[2026-02-14 22:11:29] Ticket data prepared: ticket_no=14, first_wt=5000.0, second_wt=8000.0, net_wt=3000.0, amount=90.0
+[2026-02-14 22:11:29] Initializing printer...
+[2026-02-14 22:11:29] PDF Generation - First: 5000.0, Second: 8000.0, Net (from DB): 3000.0, Net (calculated): 3000.0, Gross: 8000.0, Tare: 5000.0
+[2026-02-14 22:11:29] PDF Generated.
+[2026-02-14 22:11:29] Calling print_ticket_direct...
+[2026-02-14 22:11:29] Direct Print - First: 5000.0, Second: 8000.0, Net (from DB): 3000.0, Net (calculated): 3000.0, Gross: 8000.0, Tare: 5000.0
+[2026-02-14 22:11:29] Print result: True
+[2026-02-14 22:17:53] Starting print_ticket. Current ID: None
+[2026-02-14 22:17:53] No ID. Attempting save...
+[2026-02-14 22:17:53] Querying ticket ID: 217
+[2026-02-14 22:17:53] Ticket found. Ticket No: 15, First Wt: 1500.0, Second Wt: None, Net Wt: None
+[2026-02-14 22:17:53] Ticket data prepared: ticket_no=15, first_wt=1500.0, second_wt=0.0, net_wt=0.0, amount=123.0
+[2026-02-14 22:17:53] Initializing printer...
+[2026-02-14 22:17:53] PDF Generation - First: 1500.0, Second: 0.0, Net (from DB): 0.0, Net (calculated): 1500.0, Gross: 1500.0, Tare: 0.0
+[2026-02-14 22:17:53] PDF Generated.
+[2026-02-14 22:17:53] Calling print_ticket_direct...
+[2026-02-14 22:17:54] Direct Print - First: 1500.0, Second: 0.0, Net (from DB): 0.0, Net (calculated): 1500.0, Gross: 1500.0, Tare: 0.0
+[2026-02-14 22:17:54] Print result: True
+[2026-02-14 22:18:23] Loading 1st weighment record. Using first_weight (1500.0) normally
+[2026-02-14 22:18:23] Displayed first weight: 1500.00 kg (from first weight from 1st weighment)
+[2026-02-14 22:18:41] Starting print_ticket. Current ID: None
+[2026-02-14 22:18:41] No ID. Attempting save...
+[2026-02-14 22:18:41] Completing ticket ID 217. First Weight: 1500.0, 2nd Weight: 2500.0, Calculated Net: 1000.0
+[2026-02-14 22:18:41] Ticket completed. New ID: 218
+[2026-02-14 22:18:41] Querying ticket ID: 218
+[2026-02-14 22:18:41] Ticket found. Ticket No: 16, First Wt: 1500.0, Second Wt: 2500.0, Net Wt: 1000.0
+[2026-02-14 22:18:41] Ticket data prepared: ticket_no=16, first_wt=1500.0, second_wt=2500.0, net_wt=1000.0, amount=234.0
+[2026-02-14 22:18:41] Initializing printer...
+[2026-02-14 22:18:41] PDF Generation - First: 1500.0, Second: 2500.0, Net (from DB): 1000.0, Net (calculated): 1000.0, Gross: 2500.0, Tare: 1500.0
+[2026-02-14 22:18:41] PDF Generated.
+[2026-02-14 22:18:41] Calling print_ticket_direct...
+[2026-02-14 22:18:42] Direct Print - First: 1500.0, Second: 2500.0, Net (from DB): 1000.0, Net (calculated): 1000.0, Gross: 2500.0, Tare: 1500.0
+[2026-02-14 22:18:42] Print result: True
+[2026-02-14 22:19:14] Loading 2nd weighment record. Using second_weight (2500.0) as first_weight for new weighment
+[2026-02-14 22:19:14] Displayed first weight: 2500.00 kg (from second weight from previous 2nd weighment)
+[2026-02-14 22:19:30] Starting print_ticket. Current ID: None
+[2026-02-14 22:19:30] No ID. Attempting save...
+[2026-02-14 22:19:30] Completing ticket ID 218. First Weight: 2500.0, 2nd Weight: 8000.0, Calculated Net: 5500.0
+[2026-02-14 22:19:30] Ticket completed. New ID: 219
+[2026-02-14 22:19:30] Querying ticket ID: 219
+[2026-02-14 22:19:30] Ticket found. Ticket No: 17, First Wt: 2500.0, Second Wt: 8000.0, Net Wt: 5500.0
+[2026-02-14 22:19:30] Ticket data prepared: ticket_no=17, first_wt=2500.0, second_wt=8000.0, net_wt=5500.0, amount=56.0
+[2026-02-14 22:19:30] Initializing printer...
+[2026-02-14 22:19:30] PDF Generation - First: 2500.0, Second: 8000.0, Net (from DB): 5500.0, Net (calculated): 5500.0, Gross: 8000.0, Tare: 2500.0
+[2026-02-14 22:19:30] PDF Generated.
+[2026-02-14 22:19:30] Calling print_ticket_direct...
+[2026-02-14 22:19:31] Direct Print - First: 2500.0, Second: 8000.0, Net (from DB): 5500.0, Net (calculated): 5500.0, Gross: 8000.0, Tare: 2500.0
+[2026-02-14 22:19:31] Print result: True
+[2026-02-14 22:40:07] Starting print_ticket. Current ID: None
+[2026-02-14 22:40:07] No ID. Attempting save...
+[2026-02-14 22:40:07] Querying ticket ID: 220
+[2026-02-14 22:40:07] Ticket found. Ticket No: 18, First Wt: 12000.0, Second Wt: None, Net Wt: None
+[2026-02-14 22:40:07] Ticket data prepared: ticket_no=18, first_wt=12000.0, second_wt=0.0, net_wt=0.0, amount=123.0
+[2026-02-14 22:40:07] Initializing printer...
+[2026-02-14 22:40:07] PDF Generation - First: 12000.0, Second: 0.0, Net (from DB): 0.0, Net (calculated): 12000.0, Gross: 12000.0, Tare: 0.0
+[2026-02-14 22:40:07] PDF Generated.
+[2026-02-14 22:40:07] Calling print_ticket_direct...
+[2026-02-14 22:40:08] Direct Print - First: 12000.0, Second: 0.0, Net (from DB): 0.0, Net (calculated): 12000.0, Gross: 12000.0, Tare: 0.0
+[2026-02-14 22:40:08] Print result: True
+[2026-02-14 22:40:34] Loading 1st weighment. Using first_weight (12000.0)
+[2026-02-14 22:40:34] Displayed first weight: 12000.00 kg (from first weight from 1st weighment)
+[2026-02-14 22:40:51] Starting print_ticket. Current ID: None
+[2026-02-14 22:40:51] No ID. Attempting save...
+[2026-02-14 22:40:51] Completing ticket ID 220. First Weight: 12000.0, 2nd Weight: 80000.0, Calculated Net: 68000.0
+[2026-02-14 22:40:51] Ticket completed. New ID: 221
+[2026-02-14 22:40:51] Querying ticket ID: 221
+[2026-02-14 22:40:51] Ticket found. Ticket No: 19, First Wt: 12000.0, Second Wt: 80000.0, Net Wt: 68000.0
+[2026-02-14 22:40:51] Ticket data prepared: ticket_no=19, first_wt=12000.0, second_wt=80000.0, net_wt=68000.0, amount=234.0
+[2026-02-14 22:40:51] Initializing printer...
+[2026-02-14 22:40:51] PDF Generation - First: 12000.0, Second: 80000.0, Net (from DB): 68000.0, Net (calculated): 68000.0, Gross: 80000.0, Tare: 12000.0
+[2026-02-14 22:40:51] PDF Generated.
+[2026-02-14 22:40:51] Calling print_ticket_direct...
+[2026-02-14 22:40:52] Direct Print - First: 12000.0, Second: 80000.0, Net (from DB): 68000.0, Net (calculated): 68000.0, Gross: 80000.0, Tare: 12000.0
+[2026-02-14 22:40:52] Print result: True
+[2026-02-14 22:41:16] Loading 2nd weighment. Using second_weight (80000.0) as first_weight for current bill
+[2026-02-14 22:41:16] Displayed first weight: 80000.00 kg (from second weight from selected 2nd weighment)
+[2026-02-14 22:41:37] Starting print_ticket. Current ID: None
+[2026-02-14 22:41:37] No ID. Attempting save...
+[2026-02-14 22:41:37] Completing ticket ID 221. First Weight: 80000.0, 2nd Weight: 55000.0, Calculated Net: 25000.0
+[2026-02-14 22:41:37] Ticket completed. New ID: 222
+[2026-02-14 22:41:37] Querying ticket ID: 222
+[2026-02-14 22:41:37] Ticket found. Ticket No: 20, First Wt: 80000.0, Second Wt: 55000.0, Net Wt: 25000.0
+[2026-02-14 22:41:37] Ticket data prepared: ticket_no=20, first_wt=80000.0, second_wt=55000.0, net_wt=25000.0, amount=34.0
+[2026-02-14 22:41:37] Initializing printer...
+[2026-02-14 22:41:37] PDF Generation - First: 80000.0, Second: 55000.0, Net (from DB): 25000.0, Net (calculated): 25000.0, Gross: 80000.0, Tare: 55000.0
+[2026-02-14 22:41:37] PDF Generated.
+[2026-02-14 22:41:37] Calling print_ticket_direct...
+[2026-02-14 22:41:38] Direct Print - First: 80000.0, Second: 55000.0, Net (from DB): 25000.0, Net (calculated): 25000.0, Gross: 80000.0, Tare: 55000.0
+[2026-02-14 22:41:38] Print result: True
+[2026-02-14 23:26:34] Starting print_ticket. Current ID: None
+[2026-02-14 23:26:34] No ID. Attempting save...
+[2026-02-14 23:26:34] Querying ticket ID: 223
+[2026-02-14 23:26:34] Ticket found. Ticket No: 21, First Wt: 2345.0, Second Wt: None, Net Wt: None
+[2026-02-14 23:26:34] Ticket data prepared: ticket_no=21, first_wt=2345.0, second_wt=0.0, net_wt=0.0, amount=4567.0
+[2026-02-14 23:26:34] Initializing printer...
+[2026-02-14 23:26:34] PDF Generation - First: 2345.0, Second: 0.0, Net (from DB): 0.0, Net (calculated): 2345.0, Gross: 2345.0, Tare: 0.0
+[2026-02-14 23:26:34] PDF Generated.
+[2026-02-14 23:26:34] Calling print_ticket_direct...
+[2026-02-14 23:26:35] Direct Print - First: 2345.0, Second: 0.0, Net (from DB): 0.0, Net (calculated): 2345.0, Gross: 2345.0, Tare: 0.0
+[2026-02-14 23:26:36] Print result: True
+[2026-02-14 23:26:45] Loading 1st weighment. Using first_weight (2345.0)
+[2026-02-14 23:26:45] Displayed first weight: 2345.00 kg (from first weight from 1st weighment)
+[2026-02-14 23:26:54] Starting print_ticket. Current ID: None
+[2026-02-14 23:26:54] No ID. Attempting save...
+[2026-02-14 23:26:54] Completing ticket ID 223. First Weight: 2345.0, 2nd Weight: 87.0, Calculated Net: 2258.0
+[2026-02-14 23:26:54] Ticket completed. New ID: 224
+[2026-02-14 23:26:54] Querying ticket ID: 224
+[2026-02-14 23:26:54] Ticket found. Ticket No: 22, First Wt: 2345.0, Second Wt: 87.0, Net Wt: 2258.0
+[2026-02-14 23:26:54] Ticket data prepared: ticket_no=22, first_wt=2345.0, second_wt=87.0, net_wt=2258.0, amount=5867.0
+[2026-02-14 23:26:54] Initializing printer...
+[2026-02-14 23:26:54] PDF Generation - First: 2345.0, Second: 87.0, Net (from DB): 2258.0, Net (calculated): 2258.0, Gross: 2345.0, Tare: 87.0
+[2026-02-14 23:26:54] PDF Generated.
+[2026-02-14 23:26:54] Calling print_ticket_direct...
+[2026-02-14 23:26:55] Direct Print - First: 2345.0, Second: 87.0, Net (from DB): 2258.0, Net (calculated): 2258.0, Gross: 2345.0, Tare: 87.0
+[2026-02-14 23:26:55] Print result: True
+[2026-02-14 23:30:58] Loading 1st weighment. Using first_weight (1000.0)
+[2026-02-14 23:30:58] Displayed first weight: 1000.00 kg (from first weight from 1st weighment)
+[2026-02-14 23:31:20] Loading 2nd weighment. Using second_weight (5000.0) as first_weight for current bill
+[2026-02-14 23:31:20] Displayed first weight: 5000.00 kg (from second weight from selected 2nd weighment)
+[2026-02-19 01:00:11] Starting print_ticket. Current ID: None
+[2026-02-19 01:00:11] No ID. Attempting save...
+[2026-02-19 01:00:11] Querying ticket ID: 225
+[2026-02-19 01:00:11] Ticket found. Ticket No: 1, First Wt: 12345.0, Second Wt: None, Net Wt: None
+[2026-02-19 01:00:11] Ticket data prepared: ticket_no=1, first_wt=12345.0, second_wt=0.0, net_wt=0.0, amount=243.0
+[2026-02-19 01:00:11] Initializing printer...
+[2026-02-19 01:00:11] PDF Generation - First: 12345.0, Second: 0.0, Net (from DB): 0.0, Net (calculated): 12345.0, Gross: 12345.0, Tare: 0.0
+[2026-02-19 01:00:11] PDF Generated.
+[2026-02-19 01:00:11] Calling print_ticket_direct...
+[2026-02-19 01:00:12] Direct Print - First: 12345.0, Second: 0.0, Net (from DB): 0.0, Net (calculated): 12345.0, Gross: 12345.0, Tare: 0.0
+[2026-02-19 01:00:12] Print result: True
+[2026-02-19 01:12:33] Loading 1st weighment. Using first_weight (12345.0)
+[2026-02-19 01:12:33] Displayed first weight: 12345.00 kg (from first weight from 1st weighment)
+[2026-02-19 01:12:44] Starting print_ticket. Current ID: None
+[2026-02-19 01:12:44] No ID. Attempting save...
+[2026-02-19 01:12:44] Completing ticket ID 225. First Weight: 12345.0, 2nd Weight: 55000.0, Calculated Net: 42655.0
+[2026-02-19 01:12:45] Ticket completed. New ID: 226
+[2026-02-19 01:12:45] Querying ticket ID: 226
+[2026-02-19 01:12:45] Ticket found. Ticket No: 2, First Wt: 12345.0, Second Wt: 55000.0, Net Wt: 42655.0
+[2026-02-19 01:12:45] Ticket data prepared: ticket_no=2, first_wt=12345.0, second_wt=55000.0, net_wt=42655.0, amount=123.0
+[2026-02-19 01:12:45] Initializing printer...
+[2026-02-19 01:12:45] PDF Generation - First: 12345.0, Second: 55000.0, Net (from DB): 42655.0, Net (calculated): 42655.0, Gross: 55000.0, Tare: 12345.0
+[2026-02-19 01:12:45] PDF Generated.
+[2026-02-19 01:12:45] Calling print_ticket_direct...
+[2026-02-19 01:12:46] Direct Print - First: 12345.0, Second: 55000.0, Net (from DB): 42655.0, Net (calculated): 42655.0, Gross: 55000.0, Tare: 12345.0
+[2026-02-19 01:12:46] Print result: True
+[2026-02-21 19:06:59] Starting print_ticket. Current ID: None
+[2026-02-21 19:06:59] No ID. Attempting save...
+[2026-02-21 19:06:59] Querying ticket ID: 227
+[2026-02-21 19:06:59] Ticket found. Ticket No: 1, First Wt: 100.0, Second Wt: None, Net Wt: None
+[2026-02-21 19:06:59] Ticket data prepared: ticket_no=1, first_wt=100.0, second_wt=0.0, net_wt=0.0, amount=100.0
+[2026-02-21 19:06:59] Initializing printer...
+[2026-02-21 19:06:59] PDF Generation - First: 100.0, Second: 0.0, Net (from DB): 0.0, Net (calculated): 100.0, Gross: 100.0, Tare: 0.0
+[2026-02-21 19:06:59] PDF Generated.
+[2026-02-21 19:06:59] Calling print_ticket_direct...
+[2026-02-21 19:07:01] Direct Print - First: 100.0, Second: 0.0, Net (from DB): 0.0, Net (calculated): 100.0, Gross: 100.0, Tare: 0.0
+[2026-02-21 19:07:01] Print result: True
+[2026-02-21 19:07:17] Starting print_ticket. Current ID: None
+[2026-02-21 19:07:17] No ID. Attempting save...
+[2026-02-21 19:07:17] Querying ticket ID: 228
+[2026-02-21 19:07:17] Ticket found. Ticket No: 2, First Wt: 50.0, Second Wt: None, Net Wt: None
+[2026-02-21 19:07:17] Ticket data prepared: ticket_no=2, first_wt=50.0, second_wt=0.0, net_wt=0.0, amount=150.0
+[2026-02-21 19:07:17] Initializing printer...
+[2026-02-21 19:07:17] PDF Generation - First: 50.0, Second: 0.0, Net (from DB): 0.0, Net (calculated): 50.0, Gross: 50.0, Tare: 0.0
+[2026-02-21 19:07:17] PDF Generated.
+[2026-02-21 19:07:17] Calling print_ticket_direct...
+[2026-02-21 19:07:17] Direct Print - First: 50.0, Second: 0.0, Net (from DB): 0.0, Net (calculated): 50.0, Gross: 50.0, Tare: 0.0
+[2026-02-21 19:07:17] Print result: True
+[2026-02-21 19:07:36] Loading 1st weighment. Using first_weight (100.0)
+[2026-02-21 19:07:36] Displayed first weight: 100.00 kg (from first weight from 1st weighment)
+[2026-02-21 19:07:50] Starting print_ticket. Current ID: None
+[2026-02-21 19:07:50] No ID. Attempting save...
+[2026-02-21 19:07:50] Completing ticket ID 227. First Weight: 100.0, 2nd Weight: 150.0, Calculated Net: 50.0
+[2026-02-21 19:07:50] Ticket completed. New ID: 229
+[2026-02-21 19:07:50] Querying ticket ID: 229
+[2026-02-21 19:07:50] Ticket found. Ticket No: 3, First Wt: 100.0, Second Wt: 150.0, Net Wt: 50.0
+[2026-02-21 19:07:50] Ticket data prepared: ticket_no=3, first_wt=100.0, second_wt=150.0, net_wt=50.0, amount=1000.0
+[2026-02-21 19:07:50] Initializing printer...
+[2026-02-21 19:07:50] PDF Generation - First: 100.0, Second: 150.0, Net (from DB): 50.0, Net (calculated): 50.0, Gross: 150.0, Tare: 100.0
+[2026-02-21 19:07:50] PDF Generated.
+[2026-02-21 19:07:50] Calling print_ticket_direct...
+[2026-02-21 19:07:50] Direct Print - First: 100.0, Second: 150.0, Net (from DB): 50.0, Net (calculated): 50.0, Gross: 150.0, Tare: 100.0
+[2026-02-21 19:07:50] Print result: True
+[2026-02-21 19:08:06] Loading 2nd weighment. Using second_weight (150.0) as first_weight for current bill
+[2026-02-21 19:08:06] Displayed first weight: 150.00 kg (from second weight from selected 2nd weighment)
+[2026-02-21 19:08:15] Starting print_ticket. Current ID: None
+[2026-02-21 19:08:15] No ID. Attempting save...
+[2026-02-21 19:08:15] Completing ticket ID 229. First Weight: 150.0, 2nd Weight: 50.0, Calculated Net: 100.0
+[2026-02-21 19:08:15] Ticket completed. New ID: 230
+[2026-02-21 19:08:15] Querying ticket ID: 230
+[2026-02-21 19:08:15] Ticket found. Ticket No: 4, First Wt: 150.0, Second Wt: 50.0, Net Wt: 100.0
+[2026-02-21 19:08:15] Ticket data prepared: ticket_no=4, first_wt=150.0, second_wt=50.0, net_wt=100.0, amount=50.0
+[2026-02-21 19:08:15] Initializing printer...
+[2026-02-21 19:08:15] PDF Generation - First: 150.0, Second: 50.0, Net (from DB): 100.0, Net (calculated): 100.0, Gross: 150.0, Tare: 50.0
+[2026-02-21 19:08:15] PDF Generated.
+[2026-02-21 19:08:15] Calling print_ticket_direct...
+[2026-02-21 19:08:15] Direct Print - First: 150.0, Second: 50.0, Net (from DB): 100.0, Net (calculated): 100.0, Gross: 150.0, Tare: 50.0
+[2026-02-21 19:08:15] Print result: True
+[2026-02-21 19:15:56] Loading 2nd weighment. Using second_weight (50.0) as first_weight for current bill
+[2026-02-21 19:15:56] Displayed first weight: 50.00 kg (from second weight from selected 2nd weighment)
+[2026-02-21 19:16:09] Starting print_ticket. Current ID: None
+[2026-02-21 19:16:09] No ID. Attempting save...
+[2026-02-21 19:16:09] Completing ticket ID 230. First Weight: 50.0, 2nd Weight: 10.0, Calculated Net: 40.0
+[2026-02-21 19:16:09] Ticket completed. New ID: 231
+[2026-02-21 19:16:09] Querying ticket ID: 231
+[2026-02-21 19:16:09] Ticket found. Ticket No: 5, First Wt: 50.0, Second Wt: 10.0, Net Wt: 40.0
+[2026-02-21 19:16:09] Ticket data prepared: ticket_no=5, first_wt=50.0, second_wt=10.0, net_wt=40.0, amount=125.0
+[2026-02-21 19:16:09] Initializing printer...
+[2026-02-21 19:16:09] PDF Generation - First: 50.0, Second: 10.0, Net (from DB): 40.0, Net (calculated): 40.0, Gross: 50.0, Tare: 10.0
+[2026-02-21 19:16:09] PDF Generated.
+[2026-02-21 19:16:09] Calling print_ticket_direct...
+[2026-02-21 19:16:10] Direct Print - First: 50.0, Second: 10.0, Net (from DB): 40.0, Net (calculated): 40.0, Gross: 50.0, Tare: 10.0
+[2026-02-21 19:16:11] Print result: True
+[2026-02-22 22:46:30] Direct Print - First: 50.0, Second: 10.0, Net (from DB): 40.0, Net (calculated): 40.0, Gross: 50.0, Tare: 10.0
+[2026-02-22 22:46:52] Starting print_ticket. Current ID: None
+[2026-02-22 22:46:52] No ID. Attempting save...
+[2026-02-22 22:46:52] Querying ticket ID: 232
+[2026-02-22 22:46:52] Ticket found. Ticket No: 1, First Wt: 346576.0, Second Wt: None, Net Wt: None
+[2026-02-22 22:46:52] Ticket data prepared: ticket_no=1, first_wt=346576.0, second_wt=0.0, net_wt=0.0, amount=124354.0
+[2026-02-22 22:46:52] Initializing printer...
+[2026-02-22 22:46:52] PDF Generation - First: 346576.0, Second: 0.0, Net (from DB): 0.0, Net (calculated): 346576.0, Gross: 346576.0, Tare: 0.0
+[2026-02-22 22:46:52] PDF Generated.
+[2026-02-22 22:46:52] Calling print_ticket_direct...
+[2026-02-22 22:46:52] Direct Print - First: 346576.0, Second: 0.0, Net (from DB): 0.0, Net (calculated): 346576.0, Gross: 346576.0, Tare: 0.0
+[2026-02-22 22:46:52] Print result: True
+[2026-02-22 23:00:21] Direct Print - First: 50.0, Second: 10.0, Net (from DB): 40.0, Net (calculated): 40.0, Gross: 50.0, Tare: 10.0
+[2026-02-22 23:07:21] Direct Print - First: 50.0, Second: 10.0, Net (from DB): 40.0, Net (calculated): 40.0, Gross: 50.0, Tare: 10.0
+[2026-02-22 23:07:58] Direct Print - First: 50.0, Second: 10.0, Net (from DB): 40.0, Net (calculated): 40.0, Gross: 50.0, Tare: 10.0
+[2026-02-22 23:08:23] Direct Print - First: 50.0, Second: 10.0, Net (from DB): 40.0, Net (calculated): 40.0, Gross: 50.0, Tare: 10.0
+[2026-02-23 11:17:55] Direct Print - First: 346576.0, Second: 0.0, Net (from DB): 0.0, Net (calculated): 346576.0, Gross: 346576.0, Tare: 0.0
+[2026-02-23 20:20:11] Starting print_ticket. Current ID: None
+[2026-02-23 20:20:11] No ID. Attempting save...
+[2026-02-23 20:20:11] Querying ticket ID: 233
+[2026-02-23 20:20:11] Ticket found. Ticket No: 1, First Wt: 12345.0, Second Wt: None, Net Wt: None
+[2026-02-23 20:20:11] Ticket data prepared: ticket_no=1, first_wt=12345.0, second_wt=0.0, net_wt=0.0, amount=543.0
+[2026-02-23 20:20:11] Initializing printer...
+[2026-02-23 20:20:11] PDF Generation - First: 12345.0, Second: 0.0, Net (from DB): 0.0, Net (calculated): 12345.0, Gross: 12345.0, Tare: 0.0
+[2026-02-23 20:20:11] PDF Generated.
+[2026-02-23 20:20:11] Calling print_ticket_direct...
+[2026-02-23 20:20:11] Direct Print - First: 12345.0, Second: 0.0, Net (from DB): 0.0, Net (calculated): 12345.0, Gross: 12345.0, Tare: 0.0
+[2026-02-23 20:20:11] Print result: True
+[2026-02-23 20:20:35] Direct Print - First: 12345.0, Second: 0.0, Net (from DB): 0.0, Net (calculated): 12345.0, Gross: 12345.0, Tare: 0.0
+[2026-02-23 20:21:17] Direct Print - First: 12345.0, Second: 0.0, Net (from DB): 0.0, Net (calculated): 12345.0, Gross: 12345.0, Tare: 0.0
+[2026-02-23 21:56:37] Direct Print - First: 12345.0, Second: 0.0, Net (from DB): 0.0, Net (calculated): 12345.0, Gross: 12345.0, Tare: 0.0
+[2026-03-03 22:53:02] Loading manual entry. Using tare (34567.0) as first_weight for current bill
+[2026-03-03 22:53:02] Displayed first weight: 34567.00 kg (from tare weight from selected manual entry)
+[2026-03-03 22:53:08] Starting print_ticket. Current ID: None
+[2026-03-03 22:53:08] No ID. Attempting save...
+[2026-03-03 22:53:08] Completing ticket ID 200. First Weight: 34567.0, 2nd Weight: 12.0, Calculated Net: 34555.0
+[2026-03-03 22:53:08] Ticket completed. New ID: 234
+[2026-03-03 22:53:08] Querying ticket ID: 234
+[2026-03-03 22:53:08] Ticket found. Ticket No: 1, First Wt: 34567.0, Second Wt: 12.0, Net Wt: 34555.0
+[2026-03-03 22:53:08] Ticket data prepared: ticket_no=1, first_wt=34567.0, second_wt=12.0, net_wt=34555.0, amount=0.0
+[2026-03-03 22:53:08] Initializing printer...
+[2026-03-03 22:53:08] PDF Generation - First: 34567.0, Second: 12.0, Net (from DB): 34555.0, Net (calculated): 34555.0, Gross: 34567.0, Tare: 12.0
+[2026-03-03 22:53:08] PDF Generated.
+[2026-03-03 22:53:08] Calling print_ticket_direct...
+[2026-03-03 22:53:12] Direct Print - First: 34567.0, Second: 12.0, Net (from DB): 34555.0, Net (calculated): 34555.0, Gross: 34567.0, Tare: 12.0
+[2026-03-03 22:53:12] Print result: True
+[2026-03-03 22:53:30] Loading 1st weighment. Using first_weight (12345.0)
+[2026-03-03 22:53:30] Displayed first weight: 12345.00 kg (from first weight from 1st weighment)
+[2026-03-03 22:53:38] Starting print_ticket. Current ID: None
+[2026-03-03 22:53:38] No ID. Attempting save...
+[2026-03-03 22:53:38] Completing ticket ID 233. First Weight: 12345.0, 2nd Weight: 123.0, Calculated Net: 12222.0
+[2026-03-03 22:53:38] Ticket completed. New ID: 235
+[2026-03-03 22:53:38] Querying ticket ID: 235
+[2026-03-03 22:53:38] Ticket found. Ticket No: 1, First Wt: 12345.0, Second Wt: 123.0, Net Wt: 12222.0
+[2026-03-03 22:53:38] Ticket data prepared: ticket_no=1, first_wt=12345.0, second_wt=123.0, net_wt=12222.0, amount=0.0
+[2026-03-03 22:53:38] Initializing printer...
+[2026-03-03 22:53:38] PDF Generation - First: 12345.0, Second: 123.0, Net (from DB): 12222.0, Net (calculated): 12222.0, Gross: 12345.0, Tare: 123.0
+[2026-03-03 22:53:38] PDF Generated.
+[2026-03-03 22:53:38] Calling print_ticket_direct...
+[2026-03-03 22:53:40] Direct Print - First: 12345.0, Second: 123.0, Net (from DB): 12222.0, Net (calculated): 12222.0, Gross: 12345.0, Tare: 123.0
+[2026-03-03 22:53:40] Print result: True
+[2026-03-03 22:54:17] Starting print_ticket. Current ID: None
+[2026-03-03 22:54:17] No ID. Attempting save...
+[2026-03-03 22:54:17] Querying ticket ID: 236
+[2026-03-03 22:54:17] Ticket found. Ticket No: 1, First Wt: 32154.0, Second Wt: None, Net Wt: None
+[2026-03-03 22:54:17] Ticket data prepared: ticket_no=1, first_wt=32154.0, second_wt=0.0, net_wt=0.0, amount=123.0
+[2026-03-03 22:54:17] Initializing printer...
+[2026-03-03 22:54:17] PDF Generation - First: 32154.0, Second: 0.0, Net (from DB): 0.0, Net (calculated): 32154.0, Gross: 32154.0, Tare: 0.0
+[2026-03-03 22:54:17] PDF Generated.
+[2026-03-03 22:54:17] Calling print_ticket_direct...
+[2026-03-03 22:54:18] Direct Print - First: 32154.0, Second: 0.0, Net (from DB): 0.0, Net (calculated): 32154.0, Gross: 32154.0, Tare: 0.0
+[2026-03-03 22:54:18] Print result: True
+[2026-03-03 22:57:27] Starting print_ticket. Current ID: None
+[2026-03-03 22:57:27] No ID. Attempting save...
+[2026-03-03 22:57:28] Querying ticket ID: 237
+[2026-03-03 22:57:28] Ticket found. Ticket No: 2, First Wt: 1234.0, Second Wt: None, Net Wt: None
+[2026-03-03 22:57:28] Ticket data prepared: ticket_no=2, first_wt=1234.0, second_wt=0.0, net_wt=0.0, amount=23.0
+[2026-03-03 22:57:28] Initializing printer...
+[2026-03-03 22:57:28] PDF Generation - First: 1234.0, Second: 0.0, Net (from DB): 0.0, Net (calculated): 1234.0, Gross: 1234.0, Tare: 0.0
+[2026-03-03 22:57:28] PDF Generated.
+[2026-03-03 22:57:28] Calling print_ticket_direct...
+[2026-03-03 22:57:33] Direct Print - First: 1234.0, Second: 0.0, Net (from DB): 0.0, Net (calculated): 1234.0, Gross: 1234.0, Tare: 0.0
+[2026-03-03 22:57:33] Print result: True
+[2026-03-03 22:58:23] Loading 1st weighment. Using first_weight (1234.0)
+[2026-03-03 22:58:23] Displayed first weight: 1234.00 kg (from first weight from 1st weighment)
+[2026-03-03 22:58:30] Starting print_ticket. Current ID: None
+[2026-03-03 22:58:30] No ID. Attempting save...
+[2026-03-03 22:58:30] Completing ticket ID 237. First Weight: 1234.0, 2nd Weight: 4321.0, Calculated Net: 3087.0
+[2026-03-03 22:58:30] Ticket completed. New ID: 238
+[2026-03-03 22:58:30] Querying ticket ID: 238
+[2026-03-03 22:58:30] Ticket found. Ticket No: 3, First Wt: 1234.0, Second Wt: 4321.0, Net Wt: 3087.0
+[2026-03-03 22:58:30] Ticket data prepared: ticket_no=3, first_wt=1234.0, second_wt=4321.0, net_wt=3087.0, amount=0.0
+[2026-03-03 22:58:30] Initializing printer...
+[2026-03-03 22:58:30] PDF Generation - First: 1234.0, Second: 4321.0, Net (from DB): 3087.0, Net (calculated): 3087.0, Gross: 4321.0, Tare: 1234.0
+[2026-03-03 22:58:30] PDF Generated.
+[2026-03-03 22:58:30] Calling print_ticket_direct...
+[2026-03-03 22:58:31] Direct Print - First: 1234.0, Second: 4321.0, Net (from DB): 3087.0, Net (calculated): 3087.0, Gross: 4321.0, Tare: 1234.0
+[2026-03-03 22:58:31] Print result: True
+[2026-03-03 22:58:42] Loading 1st weighment. Using first_weight (1000.0)
+[2026-03-03 22:58:42] Displayed first weight: 1000.00 kg (from first weight from 1st weighment)
+[2026-03-03 22:58:50] Starting print_ticket. Current ID: None
+[2026-03-03 22:58:50] No ID. Attempting save...
+[2026-03-03 22:58:50] Completing ticket ID 214. First Weight: 1000.0, 2nd Weight: 88876.0, Calculated Net: 87876.0
+[2026-03-03 22:58:50] Ticket completed. New ID: 239
+[2026-03-03 22:58:50] Querying ticket ID: 239
+[2026-03-03 22:58:50] Ticket found. Ticket No: 4, First Wt: 1000.0, Second Wt: 88876.0, Net Wt: 87876.0
+[2026-03-03 22:58:50] Ticket data prepared: ticket_no=4, first_wt=1000.0, second_wt=88876.0, net_wt=87876.0, amount=13.0
+[2026-03-03 22:58:50] Initializing printer...
+[2026-03-03 22:58:50] PDF Generation - First: 1000.0, Second: 88876.0, Net (from DB): 87876.0, Net (calculated): 87876.0, Gross: 88876.0, Tare: 1000.0
+[2026-03-03 22:58:50] PDF Generated.
+[2026-03-03 22:58:50] Calling print_ticket_direct...
+[2026-03-03 22:58:51] Direct Print - First: 1000.0, Second: 88876.0, Net (from DB): 87876.0, Net (calculated): 87876.0, Gross: 88876.0, Tare: 1000.0
+[2026-03-03 22:58:51] Print result: True
+[2026-03-06 00:59:04] Starting print_ticket. Current ID: None
+[2026-03-06 00:59:04] No ID. Attempting save...
+[2026-03-06 00:59:04] Querying ticket ID: 240
+[2026-03-06 00:59:04] Ticket found. Ticket No: 1, First Wt: 123.0, Second Wt: None, Net Wt: None
+[2026-03-06 00:59:04] Ticket data prepared: ticket_no=1, first_wt=123.0, second_wt=0.0, net_wt=0.0, amount=12.0
+[2026-03-06 00:59:04] Initializing printer...
+[2026-03-06 00:59:04] PDF Generation - First: 123.0, Second: 0.0, Net (from DB): 0.0, Net (calculated): 123.0, Gross: 123.0, Tare: 0.0
+[2026-03-06 00:59:04] PDF Generated.
+[2026-03-06 00:59:04] Calling print_ticket_direct...
+[2026-03-06 00:59:06] Direct Print - First: 123.0, Second: 0.0, Net (from DB): 0.0, Net (calculated): 123.0, Gross: 123.0, Tare: 0.0
+[2026-03-06 00:59:06] Print result: True
+[2026-03-06 00:59:30] Starting print_ticket. Current ID: None
+[2026-03-06 00:59:30] No ID. Attempting save...
+[2026-03-06 00:59:30] Querying ticket ID: 241
+[2026-03-06 00:59:30] Ticket found. Ticket No: 2, First Wt: 12345.0, Second Wt: None, Net Wt: None
+[2026-03-06 00:59:30] Ticket data prepared: ticket_no=2, first_wt=12345.0, second_wt=0.0, net_wt=0.0, amount=0.0
+[2026-03-06 00:59:30] Initializing printer...
+[2026-03-06 00:59:30] PDF Generation - First: 12345.0, Second: 0.0, Net (from DB): 0.0, Net (calculated): 12345.0, Gross: 12345.0, Tare: 0.0
+[2026-03-06 00:59:30] PDF Generated.
+[2026-03-06 00:59:30] Calling print_ticket_direct...
+[2026-03-06 00:59:30] Direct Print - First: 12345.0, Second: 0.0, Net (from DB): 0.0, Net (calculated): 12345.0, Gross: 12345.0, Tare: 0.0
+[2026-03-06 00:59:31] Print result: True
+[2026-03-06 00:59:40] Loading 2nd weighment. Using second_weight (4321.0) as first_weight for current bill
+[2026-03-06 00:59:40] Displayed first weight: 4321.00 kg (from second weight from selected 2nd weighment)
+[2026-03-06 00:59:47] Starting print_ticket. Current ID: None
+[2026-03-06 00:59:47] No ID. Attempting save...
+[2026-03-06 00:59:47] Completing ticket ID 238. First Weight: 4321.0, 2nd Weight: 12345.0, Calculated Net: 8024.0
+[2026-03-06 00:59:47] Ticket completed. New ID: 242
+[2026-03-06 00:59:47] Querying ticket ID: 242
+[2026-03-06 00:59:47] Ticket found. Ticket No: 3, First Wt: 4321.0, Second Wt: 12345.0, Net Wt: 8024.0
+[2026-03-06 00:59:47] Ticket data prepared: ticket_no=3, first_wt=4321.0, second_wt=12345.0, net_wt=8024.0, amount=0.0
+[2026-03-06 00:59:47] Initializing printer...
+[2026-03-06 00:59:47] PDF Generation - First: 4321.0, Second: 12345.0, Net (from DB): 8024.0, Net (calculated): 8024.0, Gross: 12345.0, Tare: 4321.0
+[2026-03-06 00:59:47] PDF Generated.
+[2026-03-06 00:59:47] Calling print_ticket_direct...
+[2026-03-06 00:59:47] Direct Print - First: 4321.0, Second: 12345.0, Net (from DB): 8024.0, Net (calculated): 8024.0, Gross: 12345.0, Tare: 4321.0
+[2026-03-06 00:59:48] Print result: True
+[2026-03-06 01:00:33] Loading 1st weighment. Using first_weight (12345.0)
+[2026-03-06 01:00:33] Displayed first weight: 12345.00 kg (from first weight from 1st weighment)
+[2026-03-06 01:00:40] Starting print_ticket. Current ID: None
+[2026-03-06 01:00:40] No ID. Attempting save...
+[2026-03-06 01:00:40] Completing ticket ID 233. First Weight: 12345.0, 2nd Weight: 123.0, Calculated Net: 12222.0
+[2026-03-06 01:00:40] Ticket completed. New ID: 243
+[2026-03-06 01:00:40] Querying ticket ID: 243
+[2026-03-06 01:00:40] Ticket found. Ticket No: 3, First Wt: 12345.0, Second Wt: 123.0, Net Wt: 12222.0
+[2026-03-06 01:00:40] Ticket data prepared: ticket_no=3, first_wt=12345.0, second_wt=123.0, net_wt=12222.0, amount=0.0
+[2026-03-06 01:00:40] Initializing printer...
+[2026-03-06 01:00:40] PDF Generation - First: 12345.0, Second: 123.0, Net (from DB): 12222.0, Net (calculated): 12222.0, Gross: 12345.0, Tare: 123.0
+[2026-03-06 01:00:40] PDF Generated.
+[2026-03-06 01:00:40] Calling print_ticket_direct...
+[2026-03-06 01:00:41] Direct Print - First: 12345.0, Second: 123.0, Net (from DB): 12222.0, Net (calculated): 12222.0, Gross: 12345.0, Tare: 123.0
+[2026-03-06 01:00:41] Print result: True
+[2026-03-06 01:08:22] Starting print_ticket. Current ID: None
+[2026-03-06 01:08:22] No ID. Attempting save...
+[2026-03-06 01:08:22] Querying ticket ID: 244
+[2026-03-06 01:08:22] Ticket found. Ticket No: 4, First Wt: 1245.0, Second Wt: None, Net Wt: None
+[2026-03-06 01:08:22] Ticket data prepared: ticket_no=4, first_wt=1245.0, second_wt=0.0, net_wt=0.0, amount=0.0
+[2026-03-06 01:08:22] Initializing printer...
+[2026-03-06 01:08:22] PDF Generation - First: 1245.0, Second: 0.0, Net (from DB): 0.0, Net (calculated): 1245.0, Gross: 1245.0, Tare: 0.0
+[2026-03-06 01:08:22] PDF Generated.
+[2026-03-06 01:08:22] Calling print_ticket_direct...
+[2026-03-06 01:08:23] Direct Print - First: 1245.0, Second: 0.0, Net (from DB): 0.0, Net (calculated): 1245.0, Gross: 1245.0, Tare: 0.0
+[2026-03-06 01:08:23] Print result: True
+[2026-03-06 01:08:36] Loading 1st weighment. Using first_weight (12345.0)
+[2026-03-06 01:08:36] Displayed first weight: 12345.00 kg (from first weight from 1st weighment)
+[2026-03-06 01:08:42] Starting print_ticket. Current ID: None
+[2026-03-06 01:08:42] No ID. Attempting save...
+[2026-03-06 01:08:42] Completing ticket ID 233. First Weight: 12345.0, 2nd Weight: 1246.0, Calculated Net: 11099.0
+[2026-03-06 01:08:42] Ticket completed. New ID: 245
+[2026-03-06 01:08:42] Querying ticket ID: 245
+[2026-03-06 01:08:42] Ticket found. Ticket No: 5, First Wt: 12345.0, Second Wt: 1246.0, Net Wt: 11099.0
+[2026-03-06 01:08:42] Ticket data prepared: ticket_no=5, first_wt=12345.0, second_wt=1246.0, net_wt=11099.0, amount=0.0
+[2026-03-06 01:08:42] Initializing printer...
+[2026-03-06 01:08:42] PDF Generation - First: 12345.0, Second: 1246.0, Net (from DB): 11099.0, Net (calculated): 11099.0, Gross: 12345.0, Tare: 1246.0
+[2026-03-06 01:08:42] PDF Generated.
+[2026-03-06 01:08:42] Calling print_ticket_direct...
+[2026-03-06 01:08:43] Direct Print - First: 12345.0, Second: 1246.0, Net (from DB): 11099.0, Net (calculated): 11099.0, Gross: 12345.0, Tare: 1246.0
+[2026-03-06 01:08:43] Print result: True
+[2026-03-06 01:09:21] Loading 1st weighment. Using first_weight (1234.0)
+[2026-03-06 01:09:21] Displayed first weight: 1234.00 kg (from first weight from 1st weighment)
+[2026-03-06 01:09:28] Starting print_ticket. Current ID: None
+[2026-03-06 01:09:28] No ID. Attempting save...
+[2026-03-06 01:09:28] Completing ticket ID 237. First Weight: 1234.0, 2nd Weight: 1246.0, Calculated Net: 12.0
+[2026-03-06 01:09:28] Ticket completed. New ID: 246
+[2026-03-06 01:09:28] Querying ticket ID: 246
+[2026-03-06 01:09:28] Ticket found. Ticket No: 6, First Wt: 1234.0, Second Wt: 1246.0, Net Wt: 12.0
+[2026-03-06 01:09:28] Ticket data prepared: ticket_no=6, first_wt=1234.0, second_wt=1246.0, net_wt=12.0, amount=0.0
+[2026-03-06 01:09:28] Initializing printer...
+[2026-03-06 01:09:28] PDF Generation - First: 1234.0, Second: 1246.0, Net (from DB): 12.0, Net (calculated): 12.0, Gross: 1246.0, Tare: 1234.0
+[2026-03-06 01:09:28] PDF Generated.
+[2026-03-06 01:09:28] Calling print_ticket_direct...
+[2026-03-06 01:09:28] Direct Print - First: 1234.0, Second: 1246.0, Net (from DB): 12.0, Net (calculated): 12.0, Gross: 1246.0, Tare: 1234.0
+[2026-03-06 01:09:28] Print result: True
+[2026-03-06 01:09:37] Loading 2nd weighment. Using second_weight (4321.0) as first_weight for current bill
+[2026-03-06 01:09:37] Displayed first weight: 4321.00 kg (from second weight from selected 2nd weighment)
+[2026-03-06 01:09:43] Starting print_ticket. Current ID: None
+[2026-03-06 01:09:43] No ID. Attempting save...
+[2026-03-06 01:09:43] Completing ticket ID 238. First Weight: 4321.0, 2nd Weight: 1234.0, Calculated Net: 3087.0
+[2026-03-06 01:09:43] Ticket completed. New ID: 247
+[2026-03-06 01:09:43] Querying ticket ID: 247
+[2026-03-06 01:09:43] Ticket found. Ticket No: 7, First Wt: 4321.0, Second Wt: 1234.0, Net Wt: 3087.0
+[2026-03-06 01:09:43] Ticket data prepared: ticket_no=7, first_wt=4321.0, second_wt=1234.0, net_wt=3087.0, amount=0.0
+[2026-03-06 01:09:43] Initializing printer...
+[2026-03-06 01:09:43] PDF Generation - First: 4321.0, Second: 1234.0, Net (from DB): 3087.0, Net (calculated): 3087.0, Gross: 4321.0, Tare: 1234.0
+[2026-03-06 01:09:43] PDF Generated.
+[2026-03-06 01:09:43] Calling print_ticket_direct...
+[2026-03-06 01:09:44] Direct Print - First: 4321.0, Second: 1234.0, Net (from DB): 3087.0, Net (calculated): 3087.0, Gross: 4321.0, Tare: 1234.0
+[2026-03-06 01:09:44] Print result: True
+[2026-03-06 01:09:56] Loading 1st weighment. Using first_weight (1000.0)
+[2026-03-06 01:09:56] Displayed first weight: 1000.00 kg (from first weight from 1st weighment)
+[2026-03-06 01:10:01] Starting print_ticket. Current ID: None
+[2026-03-06 01:10:01] No ID. Attempting save...
+[2026-03-06 01:10:01] Completing ticket ID 214. First Weight: 1000.0, 2nd Weight: 1234.0, Calculated Net: 234.0
+[2026-03-06 01:10:01] Ticket completed. New ID: 248
+[2026-03-06 01:10:01] Querying ticket ID: 248
+[2026-03-06 01:10:01] Ticket found. Ticket No: 8, First Wt: 1000.0, Second Wt: 1234.0, Net Wt: 234.0
+[2026-03-06 01:10:01] Ticket data prepared: ticket_no=8, first_wt=1000.0, second_wt=1234.0, net_wt=234.0, amount=0.0
+[2026-03-06 01:10:01] Initializing printer...
+[2026-03-06 01:10:01] PDF Generation - First: 1000.0, Second: 1234.0, Net (from DB): 234.0, Net (calculated): 234.0, Gross: 1234.0, Tare: 1000.0
+[2026-03-06 01:10:01] PDF Generated.
+[2026-03-06 01:10:01] Calling print_ticket_direct...
+[2026-03-06 01:10:02] Direct Print - First: 1000.0, Second: 1234.0, Net (from DB): 234.0, Net (calculated): 234.0, Gross: 1234.0, Tare: 1000.0
+[2026-03-06 01:10:02] Print result: True
+[2026-03-06 01:11:02] Starting print_ticket. Current ID: None
+[2026-03-06 01:11:02] No ID. Attempting save...
+[2026-03-06 01:11:02] Querying ticket ID: 249
+[2026-03-06 01:11:02] Ticket found. Ticket No: 9, First Wt: 2345.0, Second Wt: None, Net Wt: None
+[2026-03-06 01:11:02] Ticket data prepared: ticket_no=9, first_wt=2345.0, second_wt=0.0, net_wt=0.0, amount=234.0
+[2026-03-06 01:11:02] Initializing printer...
+[2026-03-06 01:11:02] PDF Generation - First: 2345.0, Second: 0.0, Net (from DB): 0.0, Net (calculated): 2345.0, Gross: 2345.0, Tare: 0.0
+[2026-03-06 01:11:02] PDF Generated.
+[2026-03-06 01:11:02] Calling print_ticket_direct...
+[2026-03-06 01:11:03] Direct Print - First: 2345.0, Second: 0.0, Net (from DB): 0.0, Net (calculated): 2345.0, Gross: 2345.0, Tare: 0.0
+[2026-03-06 01:11:03] Print result: True
+[2026-03-06 01:11:27] Loading 2nd weighment. Using second_weight (123.0) as first_weight for current bill
+[2026-03-06 01:11:27] Displayed first weight: 123.00 kg (from second weight from selected 2nd weighment)
+[2026-03-06 01:11:38] Starting print_ticket. Current ID: None
+[2026-03-06 01:11:38] No ID. Attempting save...
+[2026-03-06 01:11:38] Completing ticket ID 235. First Weight: 123.0, 2nd Weight: 145.0, Calculated Net: 22.0
+[2026-03-06 01:11:38] Ticket completed. New ID: 250
+[2026-03-06 01:11:38] Querying ticket ID: 250
+[2026-03-06 01:11:38] Ticket found. Ticket No: 10, First Wt: 123.0, Second Wt: 145.0, Net Wt: 22.0
+[2026-03-06 01:11:38] Ticket data prepared: ticket_no=10, first_wt=123.0, second_wt=145.0, net_wt=22.0, amount=0.0
+[2026-03-06 01:11:38] Initializing printer...
+[2026-03-06 01:11:38] PDF Generation - First: 123.0, Second: 145.0, Net (from DB): 22.0, Net (calculated): 22.0, Gross: 145.0, Tare: 123.0
+[2026-03-06 01:11:38] PDF Generated.
+[2026-03-06 01:11:38] Calling print_ticket_direct...
+[2026-03-06 01:11:38] Direct Print - First: 123.0, Second: 145.0, Net (from DB): 22.0, Net (calculated): 22.0, Gross: 145.0, Tare: 123.0
+[2026-03-06 01:11:38] Print result: True
+[2026-03-06 01:12:46] Direct Print - First: 123.0, Second: 145.0, Net (from DB): 22.0, Net (calculated): 22.0, Gross: 145.0, Tare: 123.0
+[2026-03-06 01:13:19] Direct Print - First: 123.0, Second: 145.0, Net (from DB): 22.0, Net (calculated): 22.0, Gross: 145.0, Tare: 123.0
+[2026-03-06 01:14:09] Starting print_ticket. Current ID: 251
+[2026-03-06 01:14:09] Querying ticket ID: 251
+[2026-03-06 01:14:09] Ticket found. Ticket No: 11, First Wt: 1234.0, Second Wt: 5432.0, Net Wt: 4198.0
+[2026-03-06 01:14:09] Ticket data prepared: ticket_no=11, first_wt=1234.0, second_wt=5432.0, net_wt=4198.0, amount=123.0
+[2026-03-06 01:14:09] Initializing printer...
+[2026-03-06 01:14:09] PDF Generation - First: 1234.0, Second: 5432.0, Net (from DB): 4198.0, Net (calculated): 4198.0, Gross: 5432.0, Tare: 1234.0
+[2026-03-06 01:14:09] PDF Generated.
+[2026-03-06 01:14:09] Calling print_ticket_direct...
+[2026-03-06 01:14:09] Direct Print - First: 1234.0, Second: 5432.0, Net (from DB): 4198.0, Net (calculated): 4198.0, Gross: 5432.0, Tare: 1234.0
+[2026-03-06 01:14:10] Print result: True
+[2026-03-06 01:14:36] Direct Print - First: 1234.0, Second: 5432.0, Net (from DB): 4198.0, Net (calculated): 4198.0, Gross: 5432.0, Tare: 1234.0
+[2026-03-06 01:15:47] Starting print_ticket. Current ID: None
+[2026-03-06 01:15:47] No ID. Attempting save...
+[2026-03-06 01:15:47] Querying ticket ID: 252
+[2026-03-06 01:15:47] Ticket found. Ticket No: 12, First Wt: 12.0, Second Wt: None, Net Wt: None
+[2026-03-06 01:15:47] Ticket data prepared: ticket_no=12, first_wt=12.0, second_wt=0.0, net_wt=0.0, amount=23.0
+[2026-03-06 01:15:47] Initializing printer...
+[2026-03-06 01:15:47] PDF Generation - First: 12.0, Second: 0.0, Net (from DB): 0.0, Net (calculated): 12.0, Gross: 12.0, Tare: 0.0
+[2026-03-06 01:15:47] PDF Generated.
+[2026-03-06 01:15:47] Calling print_ticket_direct...
+[2026-03-06 01:15:48] Direct Print - First: 12.0, Second: 0.0, Net (from DB): 0.0, Net (calculated): 12.0, Gross: 12.0, Tare: 0.0
+[2026-03-06 01:15:48] Print result: True
+[2026-03-06 01:25:21] Starting print_ticket. Current ID: None
+[2026-03-06 01:25:21] No ID. Attempting save...
+[2026-03-06 01:25:21] Querying ticket ID: 253
+[2026-03-06 01:25:21] Ticket found. Ticket No: 13, First Wt: 5432.0, Second Wt: None, Net Wt: None
+[2026-03-06 01:25:21] Ticket data prepared: ticket_no=13, first_wt=5432.0, second_wt=0.0, net_wt=0.0, amount=123.0
+[2026-03-06 01:25:21] Initializing printer...
+[2026-03-06 01:25:21] PDF Generation - First: 5432.0, Second: 0.0, Net (from DB): 0.0, Net (calculated): 5432.0, Gross: 5432.0, Tare: 0.0
+[2026-03-06 01:25:21] PDF Generated.
+[2026-03-06 01:25:21] Calling print_ticket_direct...
+[2026-03-06 01:25:23] Direct Print - First: 5432.0, Second: 0.0, Net (from DB): 0.0, Net (calculated): 5432.0, Gross: 5432.0, Tare: 0.0
+[2026-03-06 01:25:23] Print result: True
+[2026-03-06 01:30:32] Loading 2nd weighment. Using second_weight (10000.0) as first_weight for current bill
+[2026-03-06 01:30:32] Displayed first weight: 10000.00 kg (from second weight from selected 2nd weighment)
+[2026-03-06 01:30:40] Starting print_ticket. Current ID: None
+[2026-03-06 01:30:40] No ID. Attempting save...
+[2026-03-06 01:30:40] Completing ticket ID 213. First Weight: 10000.0, 2nd Weight: 12345.0, Calculated Net: 2345.0
+[2026-03-06 01:30:40] Ticket completed. New ID: 254
+[2026-03-06 01:30:40] Querying ticket ID: 254
+[2026-03-06 01:30:40] Ticket found. Ticket No: 14, First Wt: 10000.0, Second Wt: 12345.0, Net Wt: 2345.0
+[2026-03-06 01:30:40] Ticket data prepared: ticket_no=14, first_wt=10000.0, second_wt=12345.0, net_wt=2345.0, amount=1245.0
+[2026-03-06 01:30:40] Initializing printer...
+[2026-03-06 01:30:40] PDF Generation - First: 10000.0, Second: 12345.0, Net (from DB): 2345.0, Net (calculated): 2345.0, Gross: 12345.0, Tare: 10000.0
+[2026-03-06 01:30:40] PDF Generated.
+[2026-03-06 01:30:40] Calling print_ticket_direct...
+[2026-03-06 01:30:48] Direct Print - First: 10000.0, Second: 12345.0, Net (from DB): 2345.0, Net (calculated): 2345.0, Gross: 12345.0, Tare: 10000.0
+[2026-03-06 01:30:49] Print result: True
+[2026-03-06 01:32:31] PDF Generation - First: 10000.0, Second: 12345.0, Net (from DB): 2345.0, Net (calculated): 2345.0, Gross: 12345.0, Tare: 10000.0
+[2026-03-10 22:00:24] Direct Print - First: 10000.0, Second: 12345.0, Net (from DB): 2345.0, Net (calculated): 2345.0, Gross: 12345.0, Tare: 10000.0
+[2026-03-10 22:01:37] Direct Print - First: 10000.0, Second: 12345.0, Net (from DB): 2345.0, Net (calculated): 2345.0, Gross: 12345.0, Tare: 10000.0
+[2026-03-10 22:02:52] Starting print_ticket. Current ID: None
+[2026-03-10 22:02:52] No ID. Attempting save...
+[2026-03-10 22:02:52] Querying ticket ID: 255
+[2026-03-10 22:02:52] Ticket found. Ticket No: 1, First Wt: 12345.0, Second Wt: None, Net Wt: None
+[2026-03-10 22:02:52] Ticket data prepared: ticket_no=1, first_wt=12345.0, second_wt=0.0, net_wt=0.0, amount=321.0
+[2026-03-10 22:02:52] Initializing printer...
+[2026-03-10 22:02:52] PDF Generation - First: 12345.0, Second: 0.0, Net (from DB): 0.0, Net (calculated): 12345.0, Gross: 12345.0, Tare: 0.0
+[2026-03-10 22:02:52] PDF Generated.
+[2026-03-10 22:02:52] Calling print_ticket_direct...
+[2026-03-10 22:02:52] Direct Print - First: 12345.0, Second: 0.0, Net (from DB): 0.0, Net (calculated): 12345.0, Gross: 12345.0, Tare: 0.0
+[2026-03-10 22:02:52] Print result: True
+[2026-03-10 22:08:46] Direct Print - First: 12345.0, Second: 0.0, Net (from DB): 0.0, Net (calculated): 12345.0, Gross: 12345.0, Tare: 0.0

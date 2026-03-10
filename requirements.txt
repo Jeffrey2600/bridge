@@ -1,0 +1,5 @@
+PyQt6
+pyserial
+reportlab
+matplotlib
+pyinstaller

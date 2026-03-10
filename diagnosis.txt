@@ -1,0 +1,35 @@
+======================================================================
+LICENSE ACTIVATION DIAGNOSTIC TOOL
+======================================================================
+
+CHECK 1: Hardware Fingerprint Stability
+----------------------------------------------------------------------
+Run 1: F07B7B6DD90466631005A3EE327D43A5
+Run 2: F07B7B6DD90466631005A3EE327D43A5
+Run 3: F07B7B6DD90466631005A3EE327D43A5
+Run 4: F07B7B6DD90466631005A3EE327D43A5
+Run 5: F07B7B6DD90466631005A3EE327D43A5
+RESULT: ✓ Hardware fingerprint is STABLE
+
+CHECK 2: License File Status
+----------------------------------------------------------------------
+License file path: C:\Users\Jeffrey\.vscode\projects\weighing_bridge\antigravity\.license.dat
+RESULT: ✗ License file does NOT exist
+
+CHECK 3: Test Activation Flow
+----------------------------------------------------------------------
+Current Fingerprint: F07B7B6DD90466631005A3EE327D43A5
+Test Master Key: TEST_KEY_123
+Generated Code: 6071-8813-1F32-4CD4-6B76-133B
+Immediate Validation: True
+RESULT: ✓ Activation validation works correctly
+
+======================================================================
+SUMMARY
+======================================================================
+Check the results above to identify the issue.
+Common problems:
+1. Unstable hardware fingerprint
+2. License generated on different machine
+3. Existing license file from previous test
+4. Bug in validation logic

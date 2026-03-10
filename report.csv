@@ -1,0 +1,19 @@
+Ticket,Vehicle,Customer,Material,Weight Type,Weight,Net Wt,Amount,Date,Status,Print
+18,TN 58 AF 9822,Siva,LOAD,First Weight,25500.0,,150.0,2025-12-27 12:33:12.594322,Pending
+17,TN 58 AF 9822,Jeffrey,LOAD,First Weight,12345.0,,123.0,2025-12-27 12:30:09.857776,Pending
+16,TN 54 AG 7890,Jeffrey,LOAD,First Weight,23456.0,,134.0,2025-12-27 12:28:41.954279,Pending
+15,TN 54 AG 7890,Jeffrey,LOAD,First Weight,12345.0,,232.0,2025-12-27 12:26:34.482181,Pending
+14,TN 58 BC 9369,Jeffrey,LOAD,First Weight,123456.0,,123.0,2025-12-27 12:24:50.961447,Pending
+13,TN 58 AF 9822,Jeffrey,LOAD,First Weight,123456.0,,134.0,2025-12-27 12:16:06.305819,Pending
+12,fghj45678,Jeffrey,LOAD,First Weight,349345.0,,345.0,2025-12-27 12:09:02.433052,Pending
+11,dfghj6789,Jeffrey,LOAD,First Weight,345678.0,,345.0,2025-12-27 12:00:18.009890,Pending
+10,aserty45678,Jeffrey,LOAD,First Weight,345678.0,,578.0,2025-12-27 11:53:50.017470,Pending
+9,dfghj56789,Jeffrey,LOAD,First Weight,45678.0,,345678.0,2025-12-27 11:27:14.475945,Pending
+8,sdf4567,Jeffrey,LOAD,First Weight,2345.0,,4345.0,2025-12-27 11:15:42.260478,Pending
+7,jhgfd6543,Jeffrey,LOAD,First Weight,234567.0,,234.0,2025-12-27 11:06:49.506915,Pending
+6,sdf4567,Jeffrey,LOAD,First Weight,3456.0,,456.0,2025-12-27 10:54:08.798133,Pending
+5,asdfu456,a,EMPTY,First Weight,3456.0,,2345.0,2025-12-27 10:48:59.870078,Pending
+4,asd456,Jeffrey,LOAD,First Weight,23456.0,,2345.0,2025-12-27 10:48:16.142853,Pending
+3,q343q1,Jeffrey,LOAD,First Weight,2345.0,,4567.0,2025-12-27 10:45:55.235391,Pending
+2,sdLnoilon,Jeffrey,LOAD,First Weight,9080.0,,12566.0,2025-12-27 10:44:09.001612,Pending
+1,fsfg4323,Jeffrey,LOAD,First Weight,123.0,,23.0,2025-12-27 10:32:13.394979,Pending
